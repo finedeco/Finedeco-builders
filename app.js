@@ -9,7 +9,7 @@ const items=(k,kind,all)=>{const m={};ITEMS.forEach((x,i)=>m[x.id]={order:i,...x
 const paras=t=>String(t||'').split(/\n\s*\n/).filter(Boolean).map(p=>`<p>${esc(p)}</p>`).join('');
 const lines=t=>String(t||'').split('\n').filter(x=>x.trim()).map(l=>{const[a,...b]=l.split('|');return[a.trim(),b.join('|').trim()]});
 const cats=()=>[...items('builders','service').map(x=>x.title),'Bathrooms','HMO conversions'];
-const blob=id=>/^photos\/[\w-]+\.(jpg|png|mp4)$/.test(id||'')?id:/^[\w.:-]+$/.test(id||'')?'/_blob/'+id:'';
+const blob=id=>/^photos\/[\w-]+\.(jpg|png|mp4)$/.test(id||'')?'/'+id:/^[\w.:-]+$/.test(id||'')?'/_blob/'+id:'';
 const gal=x=>{const g=(x.gal||[]).map(v=>{const p=String(v).split('|');return[p[0],p[1]||'',p[2]||'']});return g.length||!x.img?g:[[x.img,'']]};const isV=s=>/\.mp4$/.test(s);
 
 /* floor textures, drawn once */
@@ -89,7 +89,9 @@ const dash=()=>`<div class="top"><div class="in"><h1>Dashboard</h1><nav class="t
 /* ---------- drawing and routing ---------- */
 const calc=()=>{const o=$('#m-out');if(!o)return;const n=i=>parseFloat($(i).value.replace(',','.')),a=n('#m-l')*n('#m-w'),ok=a>0&&a<1e5;o.textContent=ok?(Math.ceil(a*11-1e-9)/10).toFixed(1)+' m²':'–';$('#m-sub').textContent=ok?`Your room is ${a.toFixed(1)} m² before the extra for cuts.`:'Enter both sizes in metres, for example 4.2.'};
 const floor=()=>{const t=$('#tex');if(!t)return;t.style.background=TEX[S.floor];t.style.backgroundSize=S.floor=='lvt'?'230px':S.floor=='carpet'?'150px':'';document.querySelectorAll('[data-floor]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.floor==S.floor))};
-const route=()=>{const h=decodeURIComponent(location.hash.slice(1))||'builders',i=h.indexOf('-');return i<0?[h,'']:[h.slice(0,i),h.slice(i+1)]};
+// Every service and project has its own address, so search engines can list it
+const PATHS={"newbuilds":"/new-builds/","renovations":"/renovations/","extensions":"/extensions/","conversions":"/loft-conversions/","garages":"/garage-conversions/","team":"/trades-and-project-management/","investors":"/property-investors/","job1":"/projects/eight-new-build-houses-slough/","job3":"/projects/rear-extension-kitchen-dining-room/","job4":"/projects/period-home-renovation/","job7":"/projects/hmo-conversion-harrow/","job2":"/projects/detached-new-build-house/","job8":"/projects/dark-marble-bathroom/","job6":"/projects/fitted-media-walls/"};
+const route=()=>{let h=decodeURIComponent(location.hash.slice(1));if(!/^(builders|flooring|dashboard)(-|$)/.test(h))h=document.body.dataset.view||'builders';const i=h.indexOf('-');return i<0?[h,'']:[h.slice(0,i),h.slice(i+1)]};
 let view='';
 function render(){const[a,b]=route();let k='builders';const ae=document.activeElement,fid=app.contains(ae)?ae.id:'',sel=fid&&/^(text|search|tel|textarea)$/.test(ae.type)?[ae.selectionStart,ae.selectionEnd]:0;
  if(k=='dashboard')S.tab=TABS.some(t=>t[0]==b)?b:'enquiries';
@@ -98,9 +100,10 @@ function render(){const[a,b]=route();let k='builders';const ae=document.activeEl
  for(const id in S.dr){const e=document.getElementById(id);if(e)e.value=S.dr[id]}
  if(fid){const e=document.getElementById(fid);if(e){e.focus({preventScroll:true});if(sel)try{e.setSelectionRange(...sel)}catch{}}}
  document.querySelectorAll('#bar a').forEach(l=>l.hash=='#'+k?l.setAttribute('aria-current','page'):l.removeAttribute('aria-current'));
- const tb=$('.tabs [aria-current]');if(tb)tb.parentNode.scrollLeft=tb.offsetLeft-60;calc();floor();const v=k+(x||iv?b:k=='dashboard'?S.tab:'');if(view&&v!=view)scrollTo(0,0);view=v}
+ const tb=$('.tabs [aria-current]');if(tb)tb.parentNode.scrollLeft=tb.offsetLeft-60;app.querySelectorAll('a[href^="#builders"]').forEach(l=>{const p=PATHS[l.getAttribute('href').slice(10)];if(p)l.setAttribute('href',p);else if(l.getAttribute('href')=='#builders')l.setAttribute('href',l.dataset.go?'/#'+l.dataset.go:'/')});calc();floor();const v=k+(x||iv?b:k=='dashboard'?S.tab:'');if(view&&v!=view)scrollTo(0,0);view=v}
 let want='';const jump=i=>document.getElementById(i)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
-addEventListener('hashchange',()=>{render();if(want){jump(want);want=''}});
+const old=()=>{const p=PATHS[location.hash.replace('#builders-','')];if(p&&location.hash.startsWith('#builders-'))location.replace(p);return p};
+addEventListener('hashchange',()=>{if(old())return;render();if(want){jump(want);want=''}});
 let tt;const toast=(m,undo)=>{const t=$('#toast');t.textContent=m;if(undo){const b=document.createElement('button');b.textContent='Undo';b.onclick=()=>{t.style.display='none';undo()};t.append(b)}t.style.display='flex';clearTimeout(tt);tt=setTimeout(()=>t.style.display='none',undo?9000:4500)};
 
 /* ---------- saving ---------- */
@@ -131,7 +134,7 @@ app.addEventListener('submit',async e=>{e.preventDefault();const f=e.target,d=f.
  else if(d.site){const k=d.site,c={};for(const n of['name','headline','intro','about','phone','email','address','hours','legal','steps','extras','facts','invHead','invIntro','invSteps','whatsapp','instagram']){const e=$(`#s-${k}-${n}`);if(e)c[n]=e.value.trim()}if(!c.name||!c.phone)return toast('Add a business name and phone number first.');if(await saveSite(k,c,'Saved. The site is updated.'))drop(`s-${k}-`)}
  else if(d.item){const i=d.item,c={};for(const n of['title','place','cat','text','detail']){const x=$(`#i-${i}-${n}`);if(x)c[n]=x.value.trim()}if(!c.title)return toast('Add a title first.');if(getItem(i).kind=='project'){c.gal=readGal(i);c.img=''}drop(`i-${i}-`);S.edit=null;saveItem(i,c,'Saved. The site is updated.')}});
 app.addEventListener('click',async e=>{const t=e.target.closest('[data-go],[data-here],button');if(!t)return;const d=t.dataset;
- if(d.go){want=d.go;if(location.hash==t.hash||(!location.hash&&t.hash=='#builders')){e.preventDefault();jump(want);want=''}}
+ if(d.go){if(document.getElementById(d.go)){e.preventDefault();jump(d.go)}else if(t.hash.startsWith('#flooring'))want=d.go}
  else if(d.here){e.preventDefault();jump(d.here)}
  else if(d.gal){const id=d.gal,g=readGal(id),[v]=g.splice(+d.i,1);if(d.a=='first')g.unshift(v);Object.keys(S.dr).forEach(q=>q.startsWith(`i-${id}-cap`)&&delete S.dr[q]);saveItem(id,{img:'',gal:g},d.a=='first'?'Main photo changed':'Photo removed')}
  else if(d.ph){LB.l=[...app.querySelectorAll('.ph img')];LB.show(+d.ph);$('#lb').showModal()}
@@ -170,7 +173,7 @@ $('#lb').addEventListener('click',e=>{const b=e.target.closest('button');if(!b){
 $('#lb').addEventListener('keydown',e=>{if(e.key=='ArrowRight')LB.show(LB.i+1);if(e.key=='ArrowLeft')LB.show(LB.i-1)});
 /* ---------- start ---------- */
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({dr:S.dr,edit:S.edit,open:S.open,which:S.which,floor:S.floor}));
-const boot=d=>{Object.assign(S,d||{});render()};hot?.ready?hot.ready(boot):boot(hot?.data);
+const boot=d=>{if(old())return;Object.assign(S,d||{});render();const g=location.hash.slice(1);if(g&&!/^(builders|flooring|dashboard)/.test(g))setTimeout(()=>jump(g),60)};hot?.ready?hot.ready(boot):boot(hot?.data);
 (async()=>{const use=n=>window.claude?.use?window.claude.use(n).catch(()=>null):null;
  const[user,db,assets]=await Promise.all([use('user'),use('db'),use('assets')]);S.db=db;S.assets=assets;S.canEdit=!!(await user?.canEdit?.());
  if(!db){S.ready=true;return render()}
