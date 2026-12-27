@@ -123,3 +123,10 @@ input:not([type=checkbox]):not([type=file]),select,textarea{background:#141514!i
 .builders .stepper b{background:#2b2e28}
 .builders h2,.builders h3{color:#fff}
 p,dd,li,summary{color:#d8d8d2}
+
+/* reviews, privacy, spam trap */
+.hp{position:absolute;left:-9999px}
+.builders blockquote{background:#1d1f1b;border-left:4px solid var(--lime);padding:24px;display:flex;flex-direction:column;gap:14px}.builders blockquote p{font-size:21px;line-height:1.4;margin:0;color:#fff}
+.builders blockquote footer{background:none;border:0;padding:0;margin-top:auto;display:grid;gap:4px}.builders blockquote footer a{color:var(--lime);padding:8px 0}
+.builders .rvs{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin:22px 0}
+.policy{max-width:760px}.policy h2{font-size:26px;margin:1.4em 0 .4em}
