@@ -1,5 +1,5 @@
-# Change log: staging, 28 December 2026
-Not live. Waiting for the owner's approval.
+# Change log: 28 December 2026
+Approved by the owner and put live on 28 December 2026. The version before is tagged `before-relaunch-2026-12-28`.
 
 ## Speed (local Lighthouse, same machine before and after)
 | Homepage | Before | After |
@@ -54,6 +54,9 @@ Not live. Waiting for the owner's approval.
 ## Areas
 - Areas page lists 34 towns around London, including Uxbridge and Wembley. Homepage wording and structured data widened to match.
 - No separate Uxbridge or Wembley pages yet: they need real local jobs or guidance to be worth having.
+
+## Header
+- Instagram name now shown as a link in the top bar of every page.
 
 ## Left out because nothing proves it yet
 Insurance, qualifications, warranty terms. Ruislip, Ickenham and Pinner pages. The four-house development, as its town is not stated. Purchase prices and valuations.

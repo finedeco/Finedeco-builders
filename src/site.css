@@ -159,3 +159,5 @@ table{width:100%;border-collapse:collapse;margin:0 0 22px}th,td{text-align:left;
 .ribbon{background:#e8b04a;color:#111;padding:8px max(5vw,16px);font-size:14px;margin:0;max-width:none}
 .flogo{height:auto}footer .ic{display:inline-block}
 [hidden]{display:none!important}
+
+.follow .igl{display:flex;align-items:center;width:auto;gap:7px;padding:0 6px;white-space:nowrap}
