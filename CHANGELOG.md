@@ -46,5 +46,10 @@ Not live. Waiting for the owner's approval.
 - Prices now follow the owner's posters. Extensions: over 30 m², first fix and second-fix fitting included, customer supplies second-fix items, 60 m² from £66,000. Lofts: standard three-bedroom house, en-suite and second fixes included.
 - Number plate and address signs blurred. Site workers cropped out. Stock and illustrative images not used.
 
+## Confirmed by the owner, later on 28 December 2026
+- The Maidenhead houses have five bedrooms.
+- The owners of the Feltham, Harrow and Datchet homes are happy for them to be shown.
+- Feltham was one job, a renovation and an extension. The two pages now link to each other. Harrow is an HMO.
+
 ## Left out because nothing proves it yet
 Insurance, qualifications, warranty terms. Ruislip, Ickenham and Pinner pages. The four-house development, as its town is not stated. Purchase prices and valuations.
