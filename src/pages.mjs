@@ -225,7 +225,7 @@ uxbridge:{name:'Uxbridge',path:'/areas/uxbridge/',council:'Hillingdon Council',h
  sources:[['Hillingdon’s policy on extensions, in a council committee paper','https://modgov.hillingdon.gov.uk/documents/s61319/Planning+Committee+Report+Part+3_Policy+Appendices.pdf'],['Hillingdon’s conservation areas','https://pre.hillingdon.gov.uk/conservation-heritage-assets/conservation-areas'],['Hillingdon’s planning rule for shared houses','https://pre.hillingdon.gov.uk/planning-policy/article-4-directions/2'],['Planning Portal: extensions',PD_EXT],['Planning Portal: loft conversions',PD_LOFT]]}
 });
 // Real job, dated from the company's own Instagram posts of 5 March, 8 June and 1 September 2023
-const ICK={img:'photos/ick-steel.jpg',alt:'Bolt holes being drilled in a red steel beam on the Ickenham site',title:'New-build house, Ickenham',status:'On site from March 2023',text:'Demolition came first, then ground-floor steel in June 2023. By September we were drilling the cranked beams for the second floor.'};
+const ICK={img:'photos/ick-steel.jpg',alt:'Bolt holes being drilled in a red steel beam on the Ickenham site',title:'New-build house, Ickenham',status:'Completed, New builds',text:'Work started in March 2023 with demolition. The ground-floor steel followed in June, and by September we were drilling the cranked beams for the second floor. The photo is from that stage.'};
 Object.assign(AREAS,{
 ruislip:{name:'Ruislip',path:'/areas/ruislip/',council:'Hillingdon Council',hero:['photos/dining.jpg','Dining area and drinks station in a Fine Deco extension'],near:['ickenham','pinner','uxbridge'],
  title:'Ruislip House Extensions, Loft Conversions & Renovations | Fine Deco',
@@ -258,9 +258,9 @@ ruislip:{name:'Ruislip',path:'/areas/ruislip/',council:'Hillingdon Council',hero
  sources:[['Hillingdon’s conservation areas','https://pre.hillingdon.gov.uk/conservation-heritage-assets/conservation-areas'],['Hillingdon townscape and character study, 2023','https://pre.hillingdon.gov.uk/downloads/file/2221/hillingdon-townscape-and-character-study-2023-urban-initiatives-'],['Ruislip Residents’ Association: conservation areas','https://www.ruislipresidents.org.uk/?p=501'],['Planning Portal: loft conversions',PD_LOFT]]},
 ickenham:{name:'Ickenham',path:'/areas/ickenham/',council:'Hillingdon Council',hero:['photos/ick-steel.jpg','Steel beam being drilled on Fine Deco’s Ickenham site'],near:['ruislip','uxbridge','pinner'],
  title:'Builders in Ickenham: Extensions, Lofts & Renovations | Fine Deco',
- desc:'Fine Deco has worked in Ickenham. How the village conservation area, the Swakeleys roads, crown roofs and protected trees affect an extension or loft here.',
+ desc:'Fine Deco has built in Ickenham. How the village conservation area, the Swakeleys roads, crown roofs and protected trees affect an extension or loft here.',
  h1:'Ickenham builders for extensions, lofts and renovations',
- lead:'We know Ickenham from working on a new-build here. It is a place of large houses and generous gaps, and the council works hard to keep both.',
+ lead:'We have built a new house in Ickenham. It is a place of large houses and generous gaps, and the council works hard to keep both.',
  intro:['When Swakeleys House was sold, its land became wide suburban streets such as Swakeleys Drive, Court Road and Ivy House Road. More homes followed in the 1930s, including Ickenham Garden City.','Big plots tempt people into big extensions. Here the question is less how far back you can go, and more how much roof and width the street can take.'],
  ruleHead:'What tends to matter in Ickenham',
  ruleIntro:'Taken from Hillingdon’s extension policy and its decisions on sites in the village.',
@@ -278,9 +278,9 @@ ickenham:{name:'Ickenham',path:'/areas/ickenham/',council:'Hillingdon Council',h
  consHead:'The Ickenham Village conservation area',
  cons:['Designated in January 1970','Extended in 1983, 1990 and 2008','Has its own advisory panel, which comments on applications'],
  consText:'It has grown three times, so it now reaches beyond the old centre into residential roads. Inside it, side extensions, two-storey rear extensions and any enlargement of the roof need planning permission, and designs are expected to match the house in layout, roof shape and windows.',
- card:ICK,proof:['job3'],proofHead:'Our work in Ickenham',proofNote:'We started this new-build in March 2023, from demolition upwards. Beside it is a finished kitchen extension in Feltham.',
+ card:ICK,proof:['job3'],proofHead:'Our work in Ickenham',proofNote:'We built this new house from demolition upwards, starting in March 2023. Beside it is a finished kitchen extension in Feltham.',
  faqs:[
-  ['Have you really worked in Ickenham?','Yes. We put up the hoarding on a new-build site here in March 2023, and posted the steelwork on our Instagram that June and September.'],
+  ['Have you really worked in Ickenham?','Yes. We have completed a new-build house here. We put up the hoarding in March 2023, and posted the steelwork on our Instagram that June and September.'],
   ['Can I knock down my house and rebuild it?','It is possible, and it can suit a poor house on a good plot. It needs full planning permission, and the council will look at height, gaps and trees. A new home can also be zero-rated for VAT, which an extension is not.'],
   ['Will the advisory panel decide my application?','No. The council decides. The panel is a voluntary group that gives its view, and it is worth reading what it has said about similar houses.'],
   ['How wide can a side extension be?','No more than half the width of the original house. If it is two storeys, it should also sit 1 metre in from the boundary and 1 metre back from the front.']],
