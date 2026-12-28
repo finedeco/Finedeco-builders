@@ -2,13 +2,13 @@
 // npm run staging  -> full preview in dist-staging/ (drafts labelled, noindex, sends nothing)
 import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';
 import {PurgeCSS} from 'purgecss';import {transform} from 'lightningcss';
-import {CONFIG} from './config.mjs';import {SERVICES,AREAS,CASES} from './pages.mjs';import * as T from './templates.mjs';
+import {CONFIG} from './config.mjs';import {SERVICES,AREAS,CASES,TOWNS} from './pages.mjs';import * as T from './templates.mjs';
 const O=CONFIG.origin,ST=T.STAGING,OUT=ST?'dist-staging':'.',TODAY='2026-12-28',meta=JSON.parse(fs.readFileSync('src/meta.json')),{esc,SITE:s}=T;
 const wr=(f,b)=>{f=path.join(OUT,f);fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,b)};
 if(ST){fs.rmSync(OUT,{recursive:true,force:true});for(const d of['photos','fonts'])fs.cpSync(d,OUT+'/'+d,{recursive:true})}
 
 /* ---------- structured data ---------- */
-const BID=O+'/#business',city=n=>({'@type':'City',name:n}),AREA=['London','Slough','Maidenhead','Windsor','Reading','Bracknell','High Wycombe','Beaconsfield','Gerrards Cross','Staines','Guildford','Camberley','Watford','Uxbridge','Wembley','Harrow'].map(city);
+const BID=O+'/#business',city=n=>({'@type':'City',name:n}),AREA=['London',...new Set(TOWNS.flatMap(t=>t[1]))].map(city);
 const business={'@type':'GeneralContractor','@id':BID,name:'Fine Deco Builders',legalName:'Fine Deco Ltd',url:O+'/',logo:O+'/photos/logo.png',image:O+'/photos/nb-aerial.jpg',telephone:'+441753983002',email:s.email,foundingDate:'2018-02-16',identifier:{'@type':'PropertyValue',propertyID:'Companies House',value:'11210778'},address:{'@type':'PostalAddress',streetAddress:'117 Bath Road',addressLocality:'Slough',postalCode:'SL1 3UW',addressCountry:'GB'},areaServed:AREA,openingHoursSpecification:{'@type':'OpeningHoursSpecification',dayOfWeek:['Monday','Tuesday','Wednesday','Thursday','Friday'],opens:'09:00',closes:'18:00'},sameAs:['https://www.instagram.com/finedecogroup/','https://www.facebook.com/FineDecoLTD/',s.reviewUrl]};
 const crumbs=l=>({'@type':'BreadcrumbList',itemListElement:[['Home','/'],...l].map(([name,u],i)=>({'@type':'ListItem',position:i+1,name,item:O+u}))});
 const svc=(name,u,description,areaServed=AREA)=>({'@type':'Service',name,serviceType:name,description,areaServed,provider:{'@id':BID},url:O+u});

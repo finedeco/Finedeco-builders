@@ -53,7 +53,8 @@ Approved by the owner and put live on 28 December 2026. The version before is sa
 
 ## Areas
 - Areas page lists 34 towns around London, including Uxbridge and Wembley. Homepage wording and structured data widened to match.
-- No separate Uxbridge or Wembley pages yet: they need real local jobs or guidance to be worth having.
+- Homepage and contact page list every town too.
+- New Wembley and Uxbridge pages, from Brent's and Hillingdon's own rules. Approved by the owner.
 
 ## Header
 - Instagram name now shown as a link in the top bar of every page.

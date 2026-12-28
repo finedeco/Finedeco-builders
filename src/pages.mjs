@@ -164,7 +164,7 @@ maidenhead:{name:'Maidenhead',path:'/areas/maidenhead/',council:'the Royal Borou
 };
 // draft:true keeps a page on staging only, until the owner approves it
 Object.assign(AREAS,{
-wembley:{draft:true,name:'Wembley',path:'/areas/wembley/',council:'Brent Council',hero:['photos/hmo-room4.jpg','Bedroom in the shared house Fine Deco finished in Harrow'],
+wembley:{name:'Wembley',path:'/areas/wembley/',council:'Brent Council',hero:['photos/hmo-room4.jpg','Bedroom in the shared house Fine Deco finished in Harrow'],
  title:'House Extensions & Loft Conversions in Wembley | Fine Deco',
  desc:'Extending a house in Wembley? Brent’s 2025 guide allows deeper extensions and full-width dormers. The sizes, conservation areas and HMO rules explained.',
  h1:'House extensions and loft conversions in Wembley',
@@ -194,7 +194,7 @@ wembley:{draft:true,name:'Wembley',path:'/areas/wembley/',council:'Brent Council
   ['I own a flat in a converted house. What can I do?','Flats, houses split into flats and shared houses do not have permitted development rights. You will need planning permission for an extension or a dormer, and usually the freeholder’s consent too.'],
   ['Can I pave the front garden for parking?','Brent’s guide asks for at least half of the front garden to stay planted, and 4.8 metres of depth for a car parked facing the house. A dropped kerb needs separate approval from the council.']],
  sources:[['Brent’s Residential Extensions and Alterations guide, January 2025','https://democracy.brent.gov.uk/documents/s147051/Appendix%20B%20-%20Residential%20Extensions%20and%20Alterations%20SPD.pdf'],['Brent’s conservation areas','https://www.brent.gov.uk/planning-and-building-control/listed-buildings-and-conservation-areas'],['Brent’s planning rule for small shared houses','https://haveyoursay.brent.gov.uk/en-GB/projects/article-4-houses-of-multiple-occupation/2'],['Planning Portal: extensions',PD_EXT],['Planning Portal: loft conversions',PD_LOFT]]},
-uxbridge:{draft:true,name:'Uxbridge',path:'/areas/uxbridge/',council:'Hillingdon Council',hero:['photos/extension.jpg','Rear extension in yellow brick built by Fine Deco in Feltham'],
+uxbridge:{name:'Uxbridge',path:'/areas/uxbridge/',council:'Hillingdon Council',hero:['photos/extension.jpg','Rear extension in yellow brick built by Fine Deco in Feltham'],
  title:'Uxbridge Builders: Extensions, Lofts & Renovations | Fine Deco',
  desc:'Building work in Uxbridge: how Hillingdon’s plot-width rule sets your extension depth, what it says about dormers, and the ten conservation areas nearby.',
  h1:'Extensions, lofts and renovations in Uxbridge',
