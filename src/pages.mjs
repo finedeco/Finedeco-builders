@@ -224,6 +224,100 @@ uxbridge:{name:'Uxbridge',path:'/areas/uxbridge/',council:'Hillingdon Council',h
   ['Will the council accept a flat roof?','On a single storey, usually, up to 3 metres high. On two storeys it is only accepted where it suits the house, so plan for a pitched roof that matches.']],
  sources:[['Hillingdon’s policy on extensions, in a council committee paper','https://modgov.hillingdon.gov.uk/documents/s61319/Planning+Committee+Report+Part+3_Policy+Appendices.pdf'],['Hillingdon’s conservation areas','https://pre.hillingdon.gov.uk/conservation-heritage-assets/conservation-areas'],['Hillingdon’s planning rule for shared houses','https://pre.hillingdon.gov.uk/planning-policy/article-4-directions/2'],['Planning Portal: extensions',PD_EXT],['Planning Portal: loft conversions',PD_LOFT]]}
 });
+// Real job, dated from the company's own Instagram posts of 5 March, 8 June and 1 September 2023
+const ICK={img:'photos/ick-steel.jpg',alt:'Bolt holes being drilled in a red steel beam on the Ickenham site',title:'New-build house, Ickenham',status:'On site from March 2023',text:'Demolition came first, then ground-floor steel in June 2023. By September we were drilling the cranked beams for the second floor.'};
+Object.assign(AREAS,{
+ruislip:{name:'Ruislip',path:'/areas/ruislip/',council:'Hillingdon Council',hero:['photos/dining.jpg','Dining area and drinks station in a Fine Deco extension'],near:['ickenham','pinner','uxbridge'],
+ title:'Ruislip House Extensions, Loft Conversions & Renovations | Fine Deco',
+ desc:'Extending or converting a loft in Ruislip? What changes between Ruislip Village, Manor Way, Ruislip Manor and South Ruislip, and what Hillingdon allows.',
+ h1:'House extensions, lofts and renovations in Ruislip',
+ lead:'What you can build in Ruislip depends on which part of it you live in. A cottage off Manor Way and a semi in Ruislip Manor are treated very differently.',
+ intro:['The village around Manor Farm is medieval. Most of the rest arrived with the railway, in several waves, and the council protects some of those estates and not others.','Find your part of Ruislip below before you pay for drawings.'],
+ ruleHead:'Which Ruislip do you live in?',
+ ruleIntro:'These notes draw on Hillingdon Council’s conservation records and its 2023 study of the borough’s streets.',
+ points:[
+  ['Ruislip Village','A conservation area since 1969, and one of the first in the borough. It was extended in 2009 to take in the whole High Street and the early railway-era roads to the west.'],
+  ['Manor Way','A small conservation area with the first cottages built by the Ruislip Manor Cottage Society, founded in 1911 to give working families decent homes.'],
+  ['Midcroft and Moat Drive','Areas of Special Local Character. This is a local label, one step below a conservation area, and extensions still have to match the original house closely.'],
+  ['Ruislip Manor','Built mostly between 1933 and 1939 on a formal grid around Victoria Road. Not a conservation area as a whole, so the usual national rules apply to most houses.'],
+  ['Ruislip Gardens','Similar houses to Ruislip Manor, more loosely spaced. The extra room at the side can make a two-storey side extension worth looking at.'],
+  ['South Ruislip','Grew after the station opened in 1932, with the Dean Estate added after the war. Expect a wider mix of house types and construction.']],
+ blocks:[
+  ['Extensions','/extensions/',['For many Ruislip semis, the simplest route is a single-storey rear extension of up to 3 metres, which can usually be built without a planning application outside the conservation areas.','If you apply, the council’s limit is 3.3 metres on a narrow plot and 3.6 metres on one over 5 metres wide. Our Uxbridge page sets out the full Hillingdon policy, because the same one covers Ruislip.'],['Hillingdon’s extension limits in full','/areas/uxbridge/']],
+  ['Loft conversions','/loft-conversions/',['The council’s own study warns against turning one side of a matching pair from a hipped roof to a gable, because it unbalances the two houses. National rules may still let you do it without an application, so it is a choice about looks as well as space.','If you want to keep the pair matching, a rear dormer behind the original hip gives a smaller room and leaves the front alone.']],
+  ['Renovations','/renovations/',['Ruislip Village has 23 listed buildings and another 26 on the council’s local list. If yours is listed, changes inside can need consent too, so check before a wall or staircase comes out.','In the 1930s houses, the usual request is to join the back rooms into one kitchen. That normally means a steel beam, structural calculations and building control.']]],
+ consHead:'Protected areas in Ruislip',
+ cons:['Ruislip Village conservation area','Manor Way conservation area','Midcroft, Area of Special Local Character','Moat Drive, Area of Special Local Character'],
+ consText:'In the two conservation areas, side extensions, two-storey rear extensions and roof enlargements need planning permission. The larger 6 or 8 metre rear extensions through prior approval are not available there either. The council will expect a parapet on a flat-roofed extension and traditional dormers at the back.',
+ card:ICK,proof:['job3'],proofHead:'Work in the next village, and a finished extension',proofNote:'Ickenham is the neighbouring village, under the same council. The rear extension beside it is a finished job in Feltham.',
+ faqs:[
+  ['Is my house in Ruislip in a conservation area?','Check the council’s heritage map by address. The village boundary was moved in 2009, so older advice about a road west of the High Street may be out of date.'],
+  ['Can I convert the hipped roof on my Ruislip semi?','Often, yes. Outside the conservation areas it can be permitted development if the added space stays within 50 cubic metres. If you may want a two-storey side extension later, ask us first: Hillingdon does not support one after a hip-to-gable loft.'],
+  ['Do the Manor Way cottages have stricter rules?','Yes. They are in a conservation area, so the roof and sides are controlled and materials matter. A modest single-storey extension at the back is usually the most realistic option.'],
+  ['Do you work in Ruislip?','Yes. Our office is in Slough and we have worked in Ickenham, next door. We visit before we quote.']],
+ sources:[['Hillingdon’s conservation areas','https://pre.hillingdon.gov.uk/conservation-heritage-assets/conservation-areas'],['Hillingdon townscape and character study, 2023','https://pre.hillingdon.gov.uk/downloads/file/2221/hillingdon-townscape-and-character-study-2023-urban-initiatives-'],['Ruislip Residents’ Association: conservation areas','https://www.ruislipresidents.org.uk/?p=501'],['Planning Portal: loft conversions',PD_LOFT]]},
+ickenham:{name:'Ickenham',path:'/areas/ickenham/',council:'Hillingdon Council',hero:['photos/ick-steel.jpg','Steel beam being drilled on Fine Deco’s Ickenham site'],near:['ruislip','uxbridge','pinner'],
+ title:'Builders in Ickenham: Extensions, Lofts & Renovations | Fine Deco',
+ desc:'Fine Deco has worked in Ickenham. How the village conservation area, the Swakeleys roads, crown roofs and protected trees affect an extension or loft here.',
+ h1:'Ickenham builders for extensions, lofts and renovations',
+ lead:'We know Ickenham from working on a new-build here. It is a place of large houses and generous gaps, and the council works hard to keep both.',
+ intro:['When Swakeleys House was sold, its land became wide suburban streets such as Swakeleys Drive, Court Road and Ivy House Road. More homes followed in the 1930s, including Ickenham Garden City.','Big plots tempt people into big extensions. Here the question is less how far back you can go, and more how much roof and width the street can take.'],
+ ruleHead:'What tends to matter in Ickenham',
+ ruleIntro:'Taken from Hillingdon’s extension policy and its decisions on sites in the village.',
+ points:[
+  ['Space between houses','Council reports on the village have objected to schemes that eat into its open, spacious character. Filling a plot from side to side is hard to justify.'],
+  ['Crown roofs','A large flat-topped crown roof is a common way to cover a deep two-storey extension on a detached house. Hillingdon’s policy says it will not support them.'],
+  ['Full-width two-storey rears','Not accepted in the conservation area. A narrower upper floor, set in from the sides, stands a better chance.'],
+  ['Detached houses: 4 metres','The limit for a single-storey rear extension when you apply. Prior approval may allow up to 8 metres outside the conservation area.'],
+  ['Trees','Some gardens here have trees protected by preservation orders. Roots can decide where foundations go, so survey them before the design is fixed.'],
+  ['Corner plots','The council wants corners kept open, so a side extension should not come forward of the building line on the road it turns into.']],
+ blocks:[
+  ['Extensions','/extensions/',['On a detached house, a wide single-storey extension across the back often gives you more for the money than a two-storey one that has to be cut down to get approval.','The River Pinn passes through the area. Check the government’s flood map for your postcode, because a planning application in a flood zone needs a flood risk assessment.'],['Check the flood map for planning','https://flood-map-for-planning.service.gov.uk/']],
+  ['Loft conversions','/loft-conversions/',['Large roofs mean good head height, and many lofts here can take a bedroom with its own shower room. Dormers belong at the back and should cover no more than two-thirds of the roof.','On our Ickenham site we used cranked steel beams, which bend to follow the slope of the roof. The same idea can clear floor space in a loft.']],
+  ['Renovations','/renovations/',['Houses this size are often renovated in stages. We plan the heating, wiring and drainage for the finished house at the start, even if the extension comes two years later.','In the conservation area, new windows and front boundaries should suit the street, so choose them early.']]],
+ consHead:'The Ickenham Village conservation area',
+ cons:['Designated in January 1970','Extended in 1983, 1990 and 2008','Has its own advisory panel, which comments on applications'],
+ consText:'It has grown three times, so it now reaches beyond the old centre into residential roads. Inside it, side extensions, two-storey rear extensions and any enlargement of the roof need planning permission, and designs are expected to match the house in layout, roof shape and windows.',
+ card:ICK,proof:['job3'],proofHead:'Our work in Ickenham',proofNote:'We started this new-build in March 2023, from demolition upwards. Beside it is a finished kitchen extension in Feltham.',
+ faqs:[
+  ['Have you really worked in Ickenham?','Yes. We put up the hoarding on a new-build site here in March 2023, and posted the steelwork on our Instagram that June and September.'],
+  ['Can I knock down my house and rebuild it?','It is possible, and it can suit a poor house on a good plot. It needs full planning permission, and the council will look at height, gaps and trees. A new home can also be zero-rated for VAT, which an extension is not.'],
+  ['Will the advisory panel decide my application?','No. The council decides. The panel is a voluntary group that gives its view, and it is worth reading what it has said about similar houses.'],
+  ['How wide can a side extension be?','No more than half the width of the original house. If it is two storeys, it should also sit 1 metre in from the boundary and 1 metre back from the front.']],
+ sources:[['Hillingdon’s conservation areas','https://pre.hillingdon.gov.uk/conservation-heritage-assets/conservation-areas/4'],['Hillingdon’s policy on extensions, in a council committee paper','https://modgov.hillingdon.gov.uk/documents/s61319/Planning+Committee+Report+Part+3_Policy+Appendices.pdf'],['Hillingdon townscape and character study, 2023','https://pre.hillingdon.gov.uk/downloads/file/2221/hillingdon-townscape-and-character-study-2023-urban-initiatives-'],['Planning Portal: extensions',PD_EXT]]},
+pinner:{name:'Pinner',path:'/areas/pinner/',council:'Harrow Council',hero:['photos/hmo-loft.jpg','Loft bedroom finished by Fine Deco in Harrow'],near:['ruislip','ickenham','wembley'],
+ title:'Pinner Loft Conversions, Extensions & Renovations | Fine Deco',
+ desc:'Building in Pinner: Harrow’s dormer distances, its two-for-one rule on deeper extensions, and the five estates where extra planning controls apply.',
+ h1:'Loft conversions, extensions and renovations in Pinner',
+ lead:'Pinner is in the London Borough of Harrow, where the council’s guide gives exact distances for dormers and has a clever rule for deeper extensions.',
+ intro:['Harrow adopted a new Local Plan in March 2026, but its Residential Design Guide from 2010 is still in use. That is where the measurements below come from.','Pinner also has more conservation areas than most towns its size. Check that first, because it changes everything else.'],
+ ruleHead:'Harrow’s measurements at a glance',
+ ruleIntro:'What the council’s guide asks for when you need planning permission.',
+ table:{cols:['','The rule','What it means for you'],rows:[
+  ['Single-storey rear','3 m deep on a terrace or semi, 4 m on a detached house','The same as the national limit without an application'],
+  ['Going deeper','Every extra metre back must be 2 m in from the side boundary','Harrow calls this “two for one”. A stepped shape can win you more depth'],
+  ['Height at the boundary','3 m for a flat roof, 3.5 m halfway up a pitched one','Keep the high part of the roof away from next door'],
+  ['Two-storey side','First floor set back at least 1 m, with a lower roof','Stops a row of semis closing up into a terrace'],
+  ['Rear dormer','0.5 m in from the shared wall, 1 m in from the gable, 1 m up from the eaves','Draw this on your roof before you plan the room below'],
+  ['Neighbours’ light','A 45-degree line from the corner of the house next door','Upper floors should stay outside it']]},
+ ruleAfter:'Permitted development has its own limits, which are more relaxed for dormers. We would check which route suits your house before you rely on any figure here.',
+ blocks:[
+  ['Loft conversions','/loft-conversions/',['For semis and terraces, Harrow’s guide prefers extending a hipped roof into a gable with a dormer at the back. That is the opposite of the advice across the borough boundary in Ruislip.','Do it in the right order. Once the hip has become a gable, the guide says a further first-floor or two-storey side extension is not appropriate.']],
+  ['Extensions','/extensions/',['The two-for-one rule suits a wider plot. For example, a semi could go back 3 metres at the boundary and 4 metres where the wall is 2 metres in from it.','If you are thinking of a side extension at two storeys, allow for the 1 metre set-back when you measure the bedroom. It is easy to lose a wardrobe.']],
+  ['Renovations and shared houses','/renovations/',['On the five estates with extra controls, work you would expect to do freely can need permission. Ask for the council’s guidance note for your road before ordering windows or doors.','Since 12 June 2026, turning any Harrow home into a shared house for three to six people has needed planning permission.']]],
+ consHead:'Conservation areas in Pinner',
+ cons:['Pinner High Street (extra controls)','East End Farm (extra controls)','West Towers (extra controls)','Pinnerwood Park Estate (extra controls)','Pinner Hill Estate (extra controls)','Tookes Green','Moss Lane','Waxwell Lane','Waxwell Close','Pinnerwood Farm'],
+ consText:'The first five have an Article 4 Direction. That means the council has removed some of the rights other homeowners have, and the list of what needs permission differs for each one. In all ten, side extensions, two-storey rear extensions and roof enlargements need an application.',
+ proof:['job7'],proofHead:'A finished job in the same borough',proofNote:'This house in Harrow has a top-floor bedroom under the slope of the roof, and five more bedrooms below it.',
+ faqs:[
+  ['Is my Pinner road covered by an Article 4 Direction?','The council publishes maps and a list of addresses. West Towers, for example, covers most of the road of that name and part of Eastcote Road. Look up your exact number, because boundaries can split a street.'],
+  ['How close to the edge can my dormer go?','With an application, half a metre from the wall you share, 1 metre from a gable end and 1 metre up from the eaves. Permitted development only asks for about 20 centimetres from the eaves, but it limits the volume.'],
+  ['Can I get a 6 metre extension in Pinner?','On a semi or terrace outside the conservation areas, prior approval may allow it. The council writes to your neighbours, and their objections can lead to a refusal on light or outlook.'],
+  ['Is Eastcote in the same borough?','Mostly not. Eastcote is largely in Hillingdon, while Pinner is in Harrow, and Eastcote Village has a protected area on both sides. Check your council tax bill if you are near the edge.']],
+ sources:[['Harrow’s Residential Design Guide','https://www.harrow.gov.uk/downloads/file/23276/supplementary-planning-document-residential-design-guide'],['Harrow’s conservation areas and Article 4 Directions','https://www.harrow.gov.uk/planning-developments/biodiversity-conservation/5'],['Harrow Local Plan 2021 to 2041','https://www.harrow.gov.uk/localplan'],['Harrow’s rule for small shared houses','https://www.harrow.gov.uk/planning-developments/immediate-article-4-direction-small-houses-multiple-occupancy'],['Planning Portal: loft conversions',PD_LOFT]]}
+});
+AREAS.uxbridge.card=ICK;AREAS.uxbridge.proofHead='Nearby in Ickenham, and a complete house in Feltham';AREAS.uxbridge.proofNote='Ickenham is just up the road. The Feltham house was one job in two parts: a rear extension with a new kitchen, and a renovation of the rest.';
+AREAS.uxbridge.near=['ickenham','ruislip','slough'];AREAS.wembley.near=['pinner','uxbridge'];AREAS.slough.near=['maidenhead','uxbridge'];AREAS.maidenhead.near=['slough'];
 if(!process.argv.includes('--staging'))for(const k in AREAS)if(AREAS[k].draft)delete AREAS[k];
 // Case studies. Facts come from the owner, or from what the photos show. "ask" lists what is still missing.
 export const CASES={

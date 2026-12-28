@@ -1,7 +1,7 @@
 /* Fine Deco Builders: the pages are complete without this file. It adds the slideshow, photo viewer, form and tracking. */
 {
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],D=document.documentElement.dataset;
-const STAGING='staging'in D,GA=D.ga||'',FORM=D.form||'',calm=matchMedia('(prefers-reduced-motion:reduce)');
+const STAGING='staging'in D,GA=D.ga||'',ADS=D.ads||'',LAB=JSON.parse(D.adLabels||'{}'),TAG=GA||ADS,FORM=D.form||'',calm=matchMedia('(prefers-reduced-motion:reduce)');
 
 /* links shared before December 2026 used #builders-extensions and similar */
 const OLD={newbuilds:'/new-builds/',renovations:'/renovations/',extensions:'/extensions/',conversions:'/loft-conversions/',garages:'/garage-conversions/',team:'/trades-and-project-management/',investors:'/property-investors/',job1:'/projects/eight-new-build-houses-slough/',job3:'/projects/rear-extension-kitchen-dining-room/',job4:'/projects/period-home-renovation/',job7:'/projects/hmo-conversion-harrow/',job2:'/projects/detached-new-build-house/',job8:'/projects/dark-marble-bathroom/',job6:'/projects/fitted-media-walls/'};
@@ -10,14 +10,16 @@ const old=()=>{const p=OLD[location.hash.replace('#builders-','')];if(p&&locatio
 let tt;const toast=m=>{const t=$('#toast');t.textContent=m;t.style.display='flex';clearTimeout(tt);tt=setTimeout(()=>t.style.display='none',4500)};
 
 /* ---------- consent and tracking ---------- */
-const KEY='fd-analytics';const saved=()=>{try{return localStorage.getItem(KEY)}catch{return null}};let agreed=saved()=='yes',loaded=false;
-const load=()=>{if(loaded||!GA)return;loaded=true;window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
- gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});gtag('js',new Date());gtag('config',GA,{allow_google_signals:false,allow_ad_personalization_signals:false});
- if(STAGING)return;const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(GA);document.head.append(s)};
+/* A yes given for analytics alone does not cover adverts, so adding Ads asks again */
+const KEY=ADS?'fd-analytics-ads':'fd-analytics';const saved=()=>{try{return localStorage.getItem(KEY)}catch{return null}};let agreed=saved()=='yes',loaded=false;
+const load=()=>{if(loaded||!TAG)return;loaded=true;window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
+ gtag('consent','default',{analytics_storage:GA?'granted':'denied',ad_storage:ADS?'granted':'denied',ad_user_data:ADS?'granted':'denied',ad_personalization:'denied'});gtag('js',new Date());if(GA)gtag('config',GA,{allow_google_signals:false,allow_ad_personalization_signals:false});if(ADS)gtag('config',ADS,{allow_ad_personalization_signals:false});
+ if(STAGING)return;const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(TAG);document.head.append(s)};
 /* Never pass names, contact details or file names here */
-const track=(n,p={})=>{if(!GA||!agreed)return;load();gtag('event',n,p);if(STAGING)toast('Test only. Would record: '+n)};
-const choose=v=>{const was=agreed;agreed=v;try{localStorage.setItem(KEY,v?'yes':'no')}catch{}$('#ck').hidden=true;if(v)load();else if(was)try{window['ga-disable-'+GA]=true;for(const c of document.cookie.split(';')){const n=c.split('=')[0].trim();if(/^_ga/.test(n))for(const d of['','; domain='+location.hostname,'; domain=.'+location.hostname])document.cookie=n+'=; Max-Age=0; path=/'+d}}catch{}};
-if(GA){if(agreed)load();else if(!saved())$('#ck').hidden=false}
+const CONV={generate_lead:'lead',phone_click:'phone',whatsapp_click:'whatsapp'};
+const track=(n,p={})=>{if(!TAG||!agreed)return;load();if(GA)gtag('event',n,{...p,send_to:GA});const l=LAB[CONV[n]];if(ADS&&l)gtag('event','conversion',{send_to:ADS+'/'+l});if(STAGING)toast('Test only. Would record: '+n)};
+const choose=v=>{const was=agreed;agreed=v;try{localStorage.setItem(KEY,v?'yes':'no')}catch{}$('#ck').hidden=true;if(v)load();else if(was)try{if(GA)window['ga-disable-'+GA]=true;if(ADS)gtag('consent','update',{ad_storage:'denied',ad_user_data:'denied',analytics_storage:'denied'});for(const c of document.cookie.split(';')){const n=c.split('=')[0].trim();if(/^_(ga|gcl)/.test(n))for(const d of['','; domain='+location.hostname,'; domain=.'+location.hostname])document.cookie=n+'=; Max-Age=0; path=/'+d}}catch{}};
+if(TAG){if(agreed)load();else if(!saved())$('#ck').hidden=false}
 document.addEventListener('click',e=>{const a=e.target.closest('a[href]'),b=e.target.closest('button');
  if(b?.dataset.ck)return choose(b.dataset.ck=='yes');
  if(b&&'cookies'in b.dataset){$('#ck').hidden=false;$('#ck button').focus();return}

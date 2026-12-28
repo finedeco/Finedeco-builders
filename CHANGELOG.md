@@ -62,5 +62,12 @@ Approved by the owner and put live on 28 December 2026. The version before is sa
 ## About page
 - Director section and photo approved by the owner and shown.
 
+## Ruislip, Ickenham, Pinner, homepage prices, tracking (staging, not yet approved)
+- Three new area pages from Hillingdon's and Harrow's own rules. Ickenham, Ruislip and Uxbridge show the company's real Ickenham new-build site, started March 2023.
+- Homepage shows both starting prices with their conditions, taken from the same data as the service pages. Price details added to structured data.
+- Nearby areas linked from every area page. All area pages in the menu, footer and sitemap.
+- 12 more old or short addresses forwarded. True 301s ready in `_redirects`, but GitHub Pages cannot send them.
+- Google Ads conversions prepared beside GA4: successful enquiry, phone tap, WhatsApp tap. Off until real IDs are added. The build refuses badly formed IDs.
+
 ## Left out because nothing proves it yet
-Insurance, qualifications, warranty terms. Ruislip, Ickenham and Pinner pages. The four-house development, as its town is not stated. Purchase prices and valuations.
+Insurance, qualifications, warranty terms. The four-house development, as its town is not stated. Purchase prices and valuations.
