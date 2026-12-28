@@ -51,5 +51,9 @@ Not live. Waiting for the owner's approval.
 - The owners of the Feltham, Harrow and Datchet homes are happy for them to be shown.
 - Feltham was one job, a renovation and an extension. The two pages now link to each other. Harrow is an HMO.
 
+## Areas
+- Areas page lists 34 towns around London, including Uxbridge and Wembley. Homepage wording and structured data widened to match.
+- No separate Uxbridge or Wembley pages yet: they need real local jobs or guidance to be worth having.
+
 ## Left out because nothing proves it yet
 Insurance, qualifications, warranty terms. Ruislip, Ickenham and Pinner pages. The four-house development, as its town is not stated. Purchase prices and valuations.

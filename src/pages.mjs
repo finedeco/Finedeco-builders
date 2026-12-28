@@ -194,3 +194,9 @@ export const ONGOING=[
  {id:'mhd',img:'photos/mhd-roof.jpg',alt:'New pair of houses in Maidenhead from above, with the roof tiled and scaffolding up',title:'Two five-bedroom semi-detached houses',place:'Maidenhead',text:'Our own development. Work started in March 2026 and had reached the final stages by September.'},
  {id:'rdg',img:'photos/reading-floor.jpg',alt:'Underfloor heating pipes laid in the Reading house, with timber wall frames and a steel beam',title:'Four-bedroom detached house',place:'Reading',text:'A new home with open-plan living space. By August 2026 the pipes and cables were in and the underfloor heating was laid.'},
  {id:'wat',title:'Six-bedroom shared house',place:'Watford',text:'An HMO conversion for a landlord we have worked for before. Announced in July 2026.'}];
+// Towns the owner works in or asked to target. A town gets its own page only when there is enough local material for one.
+export const TOWNS=[
+ ['West and north-west London',['Uxbridge','Wembley','Harrow','Ruislip','Ickenham','Pinner','Northolt','Southall','Norwood Green','Feltham','Twickenham','Edgware','Hendon','Finchley']],
+ ['Berkshire',['Slough','Cippenham','Langley','Datchet','Windsor','Maidenhead','Bracknell','Reading']],
+ ['Buckinghamshire',['Iver','Gerrards Cross','Farnham Royal','Burnham','Taplow','Beaconsfield','Bourne End','High Wycombe']],
+ ['Surrey and Hertfordshire',['Staines','Camberley','Guildford','Watford']]];
