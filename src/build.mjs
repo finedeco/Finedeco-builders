@@ -30,6 +30,7 @@ for(const a of Object.values(AREAS)){const by=[city(a.name)];add(a.path,T.area(a
 add('/areas/',T.areaHub(),m('/areas/','Areas We Cover: Slough, Maidenhead and London | Fine Deco','Fine Deco Builders work from Bath Road in Slough across Slough, Maidenhead, nearby towns and London. Local planning guides and our work in each area.'),[crumbs([['Areas we cover','/areas/']])]);
 add('/planning-permission/',T.planningPage(),m('/planning-permission/','Got Planning Permission? Get a Building Quote | Fine Deco','Already have approved plans? Send your drawings to Fine Deco Builders for a written building quote in Slough, Maidenhead or London. Call 01753 983002.'),[crumbs([['Planning permission','/planning-permission/']])],'/photos/plot-site.jpg');
 add('/about-us/',T.about(),m('/about-us/','About Fine Deco Builders, Slough | Fine Deco Ltd','Who Fine Deco Builders are, how we run a job, our registered company details and customer reviews. Based at 117 Bath Road, Slough. Call 01753 983002.'),[crumbs([['About us','/about-us/']]),page('AboutPage','/about-us/','About Fine Deco','About Fine Deco Builders')],'/photos/nb-aerial.jpg');
+add('/contact-us/',T.contact(),m('/contact-us/','Contact Fine Deco Builders for a Quote | Slough','Get a written building quote from Fine Deco Builders. Send an enquiry, call 01753 983002, WhatsApp us or visit 117 Bath Road, Slough, by appointment.'),[crumbs([['Contact us','/contact-us/']]),page('ContactPage','/contact-us/','Contact Fine Deco Builders','Ask for a building quote')]);
 add('/privacy/',T.privacy(),m('/privacy/'),[crumbs([['Privacy policy','/privacy/']])]);
 
 /* ---------- styles and script ---------- */
@@ -66,7 +67,7 @@ ${ST?'<p class="ribbon">Staging preview, not the live website. Forms here send n
 `)}
 
 /* ---------- old addresses ---------- */
-export const MOVED={'extension':'/extensions/','rear-extension':'/extensions/','loft-conversion':'/loft-conversions/','renovation':'/renovations/','new-build':'/new-builds/','garage-conversion':'/garage-conversions/','architectural-finesse':'/trades-and-project-management/','portfolio':'/our-projects/','projects':'/our-projects/','areas-we-cover':'/areas/','services':'/#services','reviews':'/#reviews','contact-us':'/#contact'};
+export const MOVED={'extension':'/extensions/','rear-extension':'/extensions/','loft-conversion':'/loft-conversions/','renovation':'/renovations/','new-build':'/new-builds/','garage-conversion':'/garage-conversions/','architectural-finesse':'/trades-and-project-management/','portfolio':'/our-projects/','projects':'/our-projects/','areas-we-cover':'/areas/','services':'/#services','reviews':'/#reviews','contact':'/contact-us/'};
 for(const[a,b]of Object.entries(MOVED))wr(a+'/index.html',`<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><title>This page has moved | Fine Deco Builders</title><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="${O}${b.split('#')[0]}"><meta http-equiv="refresh" content="0;url=${b}"></head><body><p><a href="${b}">This page has moved</a></p></body></html>\n`);
 wr('404.html',fs.readFileSync('src/404.html','utf8'));
 /* Used only if the site moves to Cloudflare Pages or Netlify. GitHub Pages ignores both files. */

@@ -23,19 +23,20 @@ Not live. Waiting for the owner's approval.
 - New: Slough, Maidenhead, Areas we cover, Already have planning permission, Our projects, About us.
 - Rewritten: extensions, loft conversions, renovations. All 7 projects are now case studies.
 - `/rear-extension/` and `/portfolio/` were "not found" and still in search results. Now forwarded, along with likely old addresses.
-- Structured data: services by town, page trails, company number. Sitemap: 16 to 22 pages.
+- Structured data: services by town, page trails, company number. Sitemap: 16 to 23 pages.
 - FAQ and review star markup left out on purpose: Google does not show them for a business marking up its own site.
 
 ## Enquiries
 - Request a quote, Call us and WhatsApp on service, area, project-planning and About pages.
 - Drawing upload with file checks: built, off.
+- New Contact page with the enquiry form. It used to jump to the foot of the homepage.
 - Consent banner and Google Analytics events: built, off.
 
 ## Removed
 - `app.js` and `content.js` (included an unused dashboard). Content moved to `src/`. Old versions are in Git history.
 
 ## Confirmed by the owner, 28 December 2026
-- From-prices include VAT: extensions £1,100 per m², loft conversions £45,000. What they cover is still to be confirmed.
+- From-prices include VAT: extensions £1,100 per m², loft conversions £45,000. The lists of what they cover are confirmed too.
 - Every project shown, the Slough flats and the Maidenhead houses are Fine Deco’s.
 
 ## Left out because nothing proves it yet

@@ -9,7 +9,7 @@ export const CONFIG={
   // GA4 Measurement ID, e.g. G-XXXXXXXXXX. Empty = no Google code, no cookies, no banner.
   ga4Id:'',
   approved:{
-    pricing:false,   // from-prices, what they include, and VAT treatment
+    pricing:true,    // from-prices, what they include, and VAT treatment (owner confirmed 28 Dec 2026)
     director:false,  // director's name and words on the About page
     ongoing:false    // Slough flats and Maidenhead houses on the projects page
   }
