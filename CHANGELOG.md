@@ -1,5 +1,5 @@
 # Change log: 28 December 2026
-Approved by the owner and put live on 28 December 2026. The version before is tagged `before-relaunch-2026-12-28`.
+Approved by the owner and put live on 28 December 2026. The version before is saved in the `backup-before-relaunch` branch.
 
 ## Speed (local Lighthouse, same machine before and after)
 | Homepage | Before | After |
