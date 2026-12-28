@@ -11,7 +11,7 @@ export const CONFIG={
   approved:{
     pricing:true,    // from-prices, what they include, and VAT treatment (owner confirmed 28 Dec 2026)
     director:false,  // director's name and words on the About page
-    ongoing:false    // Slough flats and Maidenhead houses on the projects page
+    ongoing:true     // jobs in progress, from the owner's Instagram posts (he asked for these 28 Dec 2026)
   }
 };
 export const FILES={max:5,each:10,total:20,types:'.pdf,.jpg,.jpeg,.png',say:'PDF, JPG or PNG. Up to 5 files, 10 MB each and 20 MB in total.'};

@@ -128,12 +128,13 @@
    "id": "job1",
    "kind": "project",
    "cat": "New builds",
-   "place": "Slough",
+   "place": "Cippenham, Slough",
    "title": "Eight new-build houses",
    "text": "An overgrown plot in Slough turned into eight new family houses.",
-   "detail": "The plot started with an old boarded-up house and long grass running to the back fence. We cleared it and built eight new houses in brick and block, with steel beams and timber floors. They stand in rows of two, three and three, with red brick fronts, dark windows and doors, and parking in front.\n\nThe house shown has a sage green fitted kitchen, herringbone floors downstairs and doors from the living room to a fenced garden. There is a cloakroom on the ground floor and a tiled bathroom upstairs.\n\nThe top floor is one large room with roof windows, built-in storage and its own shower room.",
+   "detail": "The plot started with an old boarded-up house and long grass running to the back fence. We cleared it and built eight new houses in brick and block, with steel beams and timber floors. They stand in rows of two, three and three, with red brick fronts, dark windows and doors, and parking in front.\n\nConcrete was going in during May 2025 and the roofs were on that summer. Landscaping followed in December, and the new private road was the last stage, in June 2026.\n\nThe house shown has a sage green fitted kitchen, herringbone floors downstairs and doors from the living room to a fenced garden. There is a cloakroom on the ground floor and a tiled bathroom upstairs.\n\nThe top floor is one large room with roof windows, built-in storage and its own shower room.",
    "gal": [
     "photos/nb-aerial.jpg|After: eight new houses with parking in front|s42",
+    "photos/nb-drone.jpg|All eight houses from the air, with gardens behind",
     "photos/nb-front.jpg|Red brick fronts with dark windows and doors|s50",
     "photos/nb-lounge2.jpg|Living and dining room with doors to the garden|s40",
     "photos/nb-kitchen.jpg|Sage green kitchen with herringbone floor|s55",
@@ -155,12 +156,13 @@
    "cat": "Extensions",
    "title": "Rear extension with kitchen and dining room",
    "text": "A bright open kitchen with a large island, opening onto a new patio.",
-   "detail": "The single-storey extension has a pitched tiled roof and yellow brick that sits well beside the original house. Black-framed bi-fold doors open onto a large paved patio.\n\nInside, navy and pale units run around a stone-look island with copper pendant lights above and a rooflight bringing in daylight. The dining area has its own drinks station, with a wine fridge, glass-fronted cupboards and a mosaic splashback.",
+   "detail": "The single-storey extension has a pitched tiled roof and yellow brick that sits well beside the original house. Black-framed bi-fold doors open onto a large paved patio.\n\nInside, navy and pale units run around a stone-look island with copper pendant lights above and a rooflight bringing in daylight. The dining area has its own drinks station, with a wine fridge, glass-fronted cupboards and a mosaic splashback.\n\nIt took the place of an old conservatory, and was finished in July 2024.",
    "gal": [
     "photos/kitchen.jpg|Navy kitchen with island and copper pendants|s27",
     "photos/dining.jpg|Dining area with drinks station|s88",
     "photos/extension.jpg|The extension and new patio|s50"
-   ]
+   ],
+   "place": "Feltham"
   },
   {
    "id": "job4",
@@ -177,7 +179,8 @@
     "photos/guest-room.jpg|Bedroom with its own shower room",
     "photos/stairs.jpg|Painted staircase with new carpet",
     "photos/bedroom.jpg|Oak doors and wood-look floor"
-   ]
+   ],
+   "place": "Feltham"
   },
   {
    "id": "job7",
@@ -204,7 +207,8 @@
    "detail": "White render sits above a red-brick base, with black window frames, gutters and roof tiles to match. Outside, the drive is laid in dark block paving with planting along the front.",
    "gal": [
     "photos/white-house.jpg|The finished front and drive|s68"
-   ]
+   ],
+   "place": "Datchet"
   },
   {
    "id": "job8",

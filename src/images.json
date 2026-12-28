@@ -42,6 +42,16 @@
    1500
   ]
  },
+ "director": {
+  "file": "director.jpg",
+  "w": 950,
+  "h": 905,
+  "v": [
+   480,
+   800,
+   950
+  ]
+ },
  "extension": {
   "file": "extension.jpg",
   "w": 1030,
@@ -50,6 +60,16 @@
    480,
    800,
    1030
+  ]
+ },
+ "flats-start": {
+  "file": "flats-start.jpg",
+  "w": 947,
+  "h": 885,
+  "v": [
+   480,
+   800,
+   947
   ]
  },
  "garage-room": {
@@ -169,6 +189,36 @@
    1600
   ]
  },
+ "mhd-joists": {
+  "file": "mhd-joists.jpg",
+  "w": 932,
+  "h": 1012,
+  "v": [
+   480,
+   800,
+   932
+  ]
+ },
+ "mhd-roof": {
+  "file": "mhd-roof.jpg",
+  "w": 948,
+  "h": 885,
+  "v": [
+   480,
+   800,
+   948
+  ]
+ },
+ "mhd-start": {
+  "file": "mhd-start.jpg",
+  "w": 941,
+  "h": 503,
+  "v": [
+   480,
+   800,
+   941
+  ]
+ },
  "nb-aerial": {
   "file": "nb-aerial.jpg",
   "w": 1260,
@@ -198,6 +248,16 @@
    800,
    1200,
    1600
+  ]
+ },
+ "nb-drone": {
+  "file": "nb-drone.jpg",
+  "w": 942,
+  "h": 870,
+  "v": [
+   480,
+   800,
+   942
   ]
  },
  "nb-front": {
@@ -305,6 +365,16 @@
    480,
    800,
    1105
+  ]
+ },
+ "reading-floor": {
+  "file": "reading-floor.jpg",
+  "w": 941,
+  "h": 1040,
+  "v": [
+   480,
+   800,
+   941
   ]
  },
  "shower-green": {

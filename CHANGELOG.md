@@ -10,7 +10,7 @@ Not live. Waiting for the owner's approval.
 | Desktop performance | 97 | 100 |
 | Accessibility, mobile / desktop | 93 / 96 | 100 / 100 |
 
-- 35 photos now have WebP copies in several sizes, with srcset, sizes and fixed dimensions. Originals kept.
+- All photos now have WebP copies in several sizes, with srcset, sizes and fixed dimensions. Originals kept.
 - First slideshow photo loads first. Other slides, the moving strip and photos lower down wait until needed.
 - Fonts come from our own site, not Google. Styles are inside each page. The page script went from 75 KB to about 14 KB.
 
@@ -39,5 +39,12 @@ Not live. Waiting for the owner's approval.
 - From-prices include VAT: extensions £1,100 per m², loft conversions £45,000. The lists of what they cover are confirmed too.
 - Every project shown, the Slough flats and the Maidenhead houses are Fine Deco’s.
 
+## Added from the owner's Instagram, 28 December 2026
+- Ongoing projects: twelve flats in Slough, two houses in Maidenhead, a detached house in Reading, a shared house in Watford.
+- Maidenhead page: photos of the houses at three stages. New aerial photo and dates on the eight Slough houses.
+- Towns: Feltham (rear extension, period home), Datchet (detached house), Cippenham (eight houses).
+- Prices now follow the owner's posters. Extensions: over 30 m², first fix and second-fix fitting included, customer supplies second-fix items, 60 m² from £66,000. Lofts: standard three-bedroom house, en-suite and second fixes included.
+- Number plate and address signs blurred. Site workers cropped out. Stock and illustrative images not used.
+
 ## Left out because nothing proves it yet
-Insurance, qualifications, warranty terms, timescales, project towns, Slough flats, Maidenhead houses. Ruislip, Ickenham and Pinner pages.
+Insurance, qualifications, warranty terms. Ruislip, Ickenham and Pinner pages. The four-house development, as its town is not stated. Purchase prices and valuations.
