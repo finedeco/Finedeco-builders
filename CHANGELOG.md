@@ -58,5 +58,8 @@ Approved by the owner and put live on 28 December 2026. The version before is sa
 ## Header
 - Instagram name now shown as a link in the top bar of every page.
 
+## About page
+- Director section and photo approved by the owner and shown.
+
 ## Left out because nothing proves it yet
 Insurance, qualifications, warranty terms. Ruislip, Ickenham and Pinner pages. The four-house development, as its town is not stated. Purchase prices and valuations.
