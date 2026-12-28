@@ -62,7 +62,7 @@ Approved by the owner and put live on 28 December 2026. The version before is sa
 ## About page
 - Director section and photo approved by the owner and shown.
 
-## Ruislip, Ickenham, Pinner, homepage prices, tracking (staging, not yet approved)
+## Ruislip, Ickenham, Pinner, homepage prices, tracking (approved and live 28 December 2026)
 - Three new area pages from Hillingdon's and Harrow's own rules. Ickenham, Ruislip and Uxbridge show the company's real Ickenham new-build, started March 2023 and completed (confirmed by the owner).
 - Homepage shows both starting prices with their conditions, taken from the same data as the service pages. Price details added to structured data.
 - Nearby areas linked from every area page. All area pages in the menu, footer and sitemap.
