@@ -34,5 +34,9 @@ Not live. Waiting for the owner's approval.
 ## Removed
 - `app.js` and `content.js` (included an unused dashboard). Content moved to `src/`. Old versions are in Git history.
 
+## Confirmed by the owner, 28 December 2026
+- From-prices include VAT: extensions £1,100 per m², loft conversions £45,000. What they cover is still to be confirmed.
+- Every project shown, the Slough flats and the Maidenhead houses are Fine Deco’s.
+
 ## Left out because nothing proves it yet
 Insurance, qualifications, warranty terms, timescales, project towns, Slough flats, Maidenhead houses. Ruislip, Ickenham and Pinner pages.

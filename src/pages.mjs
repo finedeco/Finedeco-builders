@@ -25,7 +25,7 @@ extensions:{
   ['Final checks','We go round the work with you, and building control signs off the job. Keep the completion certificate for when you sell.']],
  costHead:'What decides the cost of an extension',
  cost:['Size and shape. A plain rectangle costs less per square metre than a small or stepped one.','Ground conditions, nearby trees and drains, which decide how deep the foundations go.','How much of the back wall comes out, and the steel needed to hold the house up.','Doors, windows and rooflights.','The kitchen, bathroom, flooring and finishes you choose.','Access. A house with no side gate takes longer to dig and load.'],
- price:{head:'From £1,320 per m² including VAT',sub:'That is £1,100 per m² plus VAT at 20%.',
+ price:{head:'From £1,100 per m² including VAT',sub:'VAT at 20% is already in this figure.',
   inc:['Standard foundations on normal ground','Insulated ground floor','Brick and block walls to match the house as closely as we can','A simple pitched or flat roof, insulated and weathertight'],
   exc:['Kitchens, bathrooms, flooring and decoration','Large glazed doors and rooflights','Major steelwork, and knocking through to the house','Moving drains, and deeper foundations for clay, trees or poor ground','Drawings, structural design, planning, building control and party wall fees']},
  vat:`Extending a home is normally charged VAT at 20%. Lower rates apply to a few kinds of work, such as some homes that have stood empty for two years or more. <a href="${VAT}" target="_blank" rel="noopener">HMRC’s building VAT guide</a> has the rules.`,
@@ -58,7 +58,7 @@ conversions:{
   ['Finish and sign-off','Insulation, electrics, plumbing, plaster and decoration, then building control’s completion certificate.']],
  costHead:'What decides the cost of a loft conversion',
  cost:['The type. A rooflight conversion costs far less than a mansard.','How the roof is built. Modern trussed roofs need more steel than older cut roofs.','Whether you add a shower room, and how far it is from the drains.','Where the stairs go, and any changes to the floor below.','Fire doors and alarms needed through the rest of the house.','Scaffolding and access.'],
- price:{head:'From £54,000 including VAT',sub:'That is £45,000 plus VAT at 20%.',
+ price:{head:'From £45,000 including VAT',sub:'VAT at 20% is already in this figure.',
   inc:['A rooflight or simple rear dormer conversion with one room','Structural floor and beams for a standard layout','Insulation, plasterboard and plaster','A standard staircase, basic electrics and mains smoke alarms'],
   exc:['Shower rooms and extra plumbing','Hip-to-gable, L-shaped and mansard roofs','Fitted furniture, flooring and decoration','Replacing the existing roof covering, or moving a boiler or water tank','Drawings, structural design, planning, building control and party wall fees']},
  vat:`A loft conversion in a home you live in is normally charged VAT at 20%. <a href="${VAT}" target="_blank" rel="noopener">HMRC’s building VAT guide</a> explains the few cases where a lower rate applies.`,
@@ -167,7 +167,7 @@ job1:{type:'New builds',where:'Slough',what:'Eight new-build houses',status:'Com
  scope:['Clearing the plot and the old boarded-up house','Building eight houses in rows of two, three and three','Kitchens, bathrooms and flooring','Parking, fencing and lawns'],
  challenge:'The plot ran back between existing gardens, so the new houses had to be built with neighbours along the boundary. The photos show it before work, overgrown and with an empty house at the front.',
  method:['The outer walls are red brick, with concrete blockwork inside and between the houses. Steel beams carry the first floor, and the timber joists hang from the steel and the walls on metal hangers.','The photos show the scaffolding, brickwork and floor joists part-way through. The top floor was made into one large room inside the roof, with roof windows, storage and a shower room.'],
- links:['newbuilds','investors'],ask:['Fine Deco Ltd’s exact role: developer, main contractor or both','Start and finish dates','Whether the street name can be shown','Written permission for the four photos used in the estate agent’s advert']},
+ links:['newbuilds','investors'],ask:['Start and finish dates','Whether the street name can be shown','Written permission for the four photos used in the estate agent’s advert']},
 job3:{type:'Extensions',what:'Single-storey rear extension',status:'Completed',
  scope:['Single-storey extension with a pitched tiled roof','Kitchen with island, and a dining area with a drinks station','Bi-fold doors, rooflight and lighting','Large paved patio'],
  challenge:'The house is built in yellow brick, so a new wall in the wrong shade would have stood out from the garden.',
@@ -182,11 +182,11 @@ job7:{type:'HMO conversions',where:'Harrow',what:'3-bed house to 6-bed shared ho
  scope:['Layout replanned from three bedrooms to six','Shower rooms opening off several bedrooms','New floors, spotlights and fitted blinds','Smoke alarms and safety signs throughout'],
  challenge:'Six people need far more bathrooms, sockets and escape planning than one family, inside the same walls.',
  method:['The layout was replanned so that each room has space for a bed, desk and wardrobe. Several rooms open straight into their own shower room.','The top-floor bedroom sits under the slope of the roof, with a roof window and access to the eaves.'],
- links:['investors','conversions'],ask:['Whether Fine Deco converted the loft itself. If so, this becomes your first loft conversion case study','How long it took','Owner’s permission for the photos']},
-job2:{type:'New builds',what:'Detached two-storey house',status:'Completed',scope:['Two-storey house in white render over a red-brick base','Black window frames, gutters and roof tiles','Tiled porch','Block-paved drive and planting'],links:['newbuilds'],ask:['Town','Number of bedrooms','Whether Fine Deco built the whole house','More photos, inside and during the build']},
+ links:['investors','conversions'],ask:['Whether the loft was converted as part of this job, or was already a room','How long it took','Owner’s permission for the photos']},
+job2:{type:'New builds',what:'Detached two-storey house',status:'Completed',scope:['Two-storey house in white render over a red-brick base','Black window frames, gutters and roof tiles','Tiled porch','Block-paved drive and planting'],links:['newbuilds'],ask:['Town','Number of bedrooms','More photos, inside and during the build']},
 job8:{type:'Bathrooms',what:'Bathroom',status:'Completed',scope:['Large marble-look tiles around the bath','Wall-hung vanity and wall-mounted tap','Glass bath screen and chrome towel rail'],links:['renovations'],ask:['Town','A photo of the old bathroom, if you have one']},
 job6:{type:'Fitted furniture',what:'Media walls in two homes',status:'Completed',scope:['Oak-look panels and slats with a run of white cupboards','Dark marble-look panels with lit shelves','Built-in lighting and storage'],links:['renovations'],ask:['Towns']}
 };
 export const ONGOING=[
- ['Flats in Slough','Slough','Fine Deco’s role, number of flats, stage reached and site photos.'],
- ['Five-bedroom houses in Maidenhead','Maidenhead','Fine Deco’s role, number of houses, stage reached and site photos.']];
+ ['Flats in Slough','Slough','number of flats, whether they are finished, and site photos.'],
+ ['Five-bedroom houses in Maidenhead','Maidenhead','number of houses, whether they are finished, and site photos.']];
