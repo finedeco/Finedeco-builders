@@ -162,6 +162,69 @@ maidenhead:{name:'Maidenhead',path:'/areas/maidenhead/',council:'the Royal Borou
   ['Which council do I apply to?','The Royal Borough of Windsor and Maidenhead, based at the Town Hall on St Ives Road. Taplow and Burnham, just over the river, come under Buckinghamshire Council, and the rules there are different.']],
  sources:[['Borough Wide Design Guide','https://www.rbwm.gov.uk/home/planning-and-building-control/planning-policy/planning-guidance/adopted-supplementary-planning-documents-spds/borough-wide-design-guide-spd'],['The Royal Borough’s conservation areas','https://www.rbwm.gov.uk/planning-and-building-control/conservation/conservation-areas'],['Infrastructure levy charges','https://www.rbwm.gov.uk/planning-and-building-control/planning-policy/community-infrastructure-levy-and-section-106/cil-charging-schedule'],['Planning Portal: extensions',PD_EXT]]}
 };
+// draft:true keeps a page on staging only, until the owner approves it
+Object.assign(AREAS,{
+wembley:{draft:true,name:'Wembley',path:'/areas/wembley/',council:'Brent Council',hero:['photos/hmo-room4.jpg','Bedroom in the shared house Fine Deco finished in Harrow'],
+ title:'House Extensions & Loft Conversions in Wembley | Fine Deco',
+ desc:'Extending a house in Wembley? Brent’s 2025 guide allows deeper extensions and full-width dormers. The sizes, conservation areas and HMO rules explained.',
+ h1:'House extensions and loft conversions in Wembley',
+ lead:'Brent Council brought in a new extensions guide in January 2025, and it is more generous than many people expect.',
+ intro:['Wembley comes under Brent Council. Its old guide from 2018 has been replaced, so advice from a few years ago, or from a neighbour’s refused application, may no longer apply.','The new guide says how big an extension can be before the council is likely to object. We have set out the main sizes below.'],
+ ruleHead:'Brent’s extension sizes at a glance',
+ ruleIntro:'The first column of figures is the national limit for building without a planning application. The second is what Brent’s guide says when you do apply.',
+ table:{cols:['','Without an application','Brent’s guide'],rows:[
+  ['Single-storey rear, terraced or semi','3 m deep','Up to 6 m deep'],
+  ['Single-storey rear, detached','4 m deep','Up to 8 m deep'],
+  ['Two-storey rear, terraced or semi','3 m deep, and 7 m from the boundary behind','Up to 3 m deep, and clear of a 45-degree line from the neighbour’s window'],
+  ['Two-storey rear, detached','3 m deep, and 7 m from the boundary behind','Up to 4 m deep, with the same 45-degree check'],
+  ['Two-storey side','Always needs permission','Up to two-thirds of the width of the house, first floor set back 0.5 m'],
+  ['Rear dormer','Up to 40 or 50 cubic metres of added roof space','Can be the full width of the roof, kept 0.2 m up from the eaves']]},
+ ruleAfter:'There is a limit that catches people out: a single-storey extension should not take up more than half the length of the garden. The guide also does not cover conservation areas or listed buildings, which have their own rules. We would check the position for your address before you rely on any figure here.',
+ blocks:[
+  ['Extensions','/extensions/',['A six-metre extension on a terraced house makes a deep room, and the middle can end up dark. Plan the rooflights and the kitchen layout together, rather than adding glass at the end.','Some Wembley streets are at risk of surface water flooding. If yours is on the council’s map, the application will generally need a flood risk assessment, and floor levels may have to change.']],
+  ['Loft conversions','/loft-conversions/',['Brent accepts a rear dormer across the whole width of the roof, which gives far more standing room than the half-width dormers some councils ask for. An L-shaped dormer can also run over part of the rear wing.','A dormer on the front is only likely to be accepted where the street already has them. Side dormers need obscured glass up to 1.7 metres above the floor.']],
+  ['Shared houses and renovations','/property-investors/',['Turning a family house into a shared house for three to six people has needed planning permission across Brent since November 2022. Many councils still allow it without.','Licensing is separate. In 2026 Brent approved a scheme for smaller shared houses across the borough. Speak to both teams before you buy a property to convert.']]],
+ consHead:'Conservation areas around Wembley',
+ cons:['Barn Hill','Wembley High Street','Sudbury Court','Lawns Court','St Andrews'],
+ consText:'Brent has 22 conservation areas, and these are among the nearest to Wembley. In the residential ones the council has removed some of the usual rights, so even new front windows, roof tiles, a paved front garden or a shed at the back can need permission.',
+ proof:['job7'],proofHead:'Finished nearby in Harrow',proofNote:'Harrow is the next borough along. This three-bedroom house became a six-bedroom shared home, with shower rooms opening off several of the bedrooms.',proofDraft:'your Instagram mentions work in Wembley HA0. Send photos and a few details, and that job should replace this one.',
+ faqs:[
+  ['Can I really build a 6 metre extension in Wembley?','Brent’s guide accepts up to 6 metres on terraced and semi-detached houses, if at least half the garden length is left and the height next to the neighbours is kept low. Beyond 3 metres you need prior approval or a full application first.'],
+  ['How high can a rear extension be?','For the deeper ones, the guide allows 4 metres overall, with the eaves no more than 2.5 metres high along the neighbours’ boundaries. Shallower extensions can have eaves up to 3 metres.'],
+  ['I own a flat in a converted house. What can I do?','Flats, houses split into flats and shared houses do not have permitted development rights. You will need planning permission for an extension or a dormer, and usually the freeholder’s consent too.'],
+  ['Can I pave the front garden for parking?','Brent’s guide asks for at least half of the front garden to stay planted, and 4.8 metres of depth for a car parked facing the house. A dropped kerb needs separate approval from the council.']],
+ sources:[['Brent’s Residential Extensions and Alterations guide, January 2025','https://democracy.brent.gov.uk/documents/s147051/Appendix%20B%20-%20Residential%20Extensions%20and%20Alterations%20SPD.pdf'],['Brent’s conservation areas','https://www.brent.gov.uk/planning-and-building-control/listed-buildings-and-conservation-areas'],['Brent’s planning rule for small shared houses','https://haveyoursay.brent.gov.uk/en-GB/projects/article-4-houses-of-multiple-occupation/2'],['Planning Portal: extensions',PD_EXT],['Planning Portal: loft conversions',PD_LOFT]]},
+uxbridge:{draft:true,name:'Uxbridge',path:'/areas/uxbridge/',council:'Hillingdon Council',hero:['photos/extension.jpg','Rear extension in yellow brick built by Fine Deco in Feltham'],
+ title:'Uxbridge Builders: Extensions, Lofts & Renovations | Fine Deco',
+ desc:'Building work in Uxbridge: how Hillingdon’s plot-width rule sets your extension depth, what it says about dormers, and the ten conservation areas nearby.',
+ h1:'Extensions, lofts and renovations in Uxbridge',
+ lead:'In Uxbridge, the width of your plot decides how far back the council will let you build.',
+ intro:['Uxbridge is in the London Borough of Hillingdon, a short drive from our office in Slough. The council’s Local Plan has one policy for home extensions, and it gives exact measurements.','Measure the width of your plot before anything else. Above or below 5 metres changes the answer.'],
+ ruleHead:'What Hillingdon’s policy says',
+ ruleIntro:'These limits come from policy DMHD 1 of the Local Plan, adopted in January 2020. They apply when you make a planning application.',
+ points:[
+  ['Narrow plots: 3.3 metres','A single-storey rear extension on a terraced or semi-detached house should be no deeper than this if the plot is 5 metres wide or less.'],
+  ['Wider plots: 3.6 metres','The limit for terraced and semi-detached houses on plots over 5 metres wide. Detached houses can go to 4 metres.'],
+  ['Low roofs at the back','A flat roof should be no higher than 3 metres, and a pitched one no higher than 3.4 metres, measured from the ground.'],
+  ['Side extensions: half the width','Two-storey ones should also be 1 metre in from the boundary and 1 metre back from the front of the house.'],
+  ['Dormers: two-thirds of the roof','They belong at the back, below the ridge, with plenty of the original slope left showing above the eaves.'],
+  ['Upstairs windows: 21 metres','A two-storey rear extension should not have windows overlooking other houses within this distance.']],
+ blocks:[
+  ['Extensions','/extensions/',['On a terraced or semi-detached house, the council’s limit is only a little deeper than the 3 metres you can usually build without applying. For a small gain, a full application may not be worth the wait.','If you need more depth, prior approval can allow up to 6 metres, or 8 on a detached house. It is a different process, and neighbours are asked first.']],
+  ['Loft conversions','/loft-conversions/',['Choose the order carefully. Hillingdon does not support a two-storey side extension on a house that already has a hip-to-gable loft. If you may want both one day, talk to us before starting either.','Many lofts can be done as permitted development, which has a volume limit instead of the two-thirds rule.']],
+  ['Renovations and shared houses','/renovations/',['Since November 2025, Hillingdon has required planning permission to turn a home into a shared house of any size, across the whole borough. Before that the rule covered only the area around Brunel University.','For a driveway, keep at least a quarter of the front garden and use a surface that lets rain through. Hard paving over 5 square metres can need permission.']]],
+ consHead:'Conservation areas in and near Uxbridge',
+ cons:['Old Uxbridge and Windsor Street','The Greenway','Uxbridge Lock','Uxbridge Moor','Rockingham Bridge','Cowley Church','Cowley Lock','Denham Lock','Hillingdon Village','Ickenham Village'],
+ consText:'Hillingdon has 31 conservation areas, and ten are in or close to Uxbridge. Expect to be asked for traditional dormers with windows that match the floor below, and a parapet on a flat-roofed extension. North Uxbridge is also an Area of Special Local Character, where the same design rules apply.',
+ proof:['job3','job4'],proofHead:'A complete house in Feltham',proofNote:'Feltham is on the same side of London. This was one job in two parts: a rear extension with a new kitchen, and a renovation of the rest of the house.',proofDraft:'a finished job in Uxbridge, Ickenham or Ruislip would make this page much stronger. Your Instagram shows a new build in Ickenham from 2023.',
+ faqs:[
+  ['How deep can my extension be in Uxbridge?','For a terraced or semi-detached house, 3.3 metres on a plot up to 5 metres wide and 3.6 metres on a wider one, if you make a full application. Detached houses can have 4 metres. Prior approval may allow more.'],
+  ['Which council do I apply to?','The London Borough of Hillingdon, which has its Civic Centre in Uxbridge. Iver and Denham, just to the west, come under Buckinghamshire Council instead.'],
+  ['Can I build over my garage or down the side?','Often, yes. A two-storey side extension should be no wider than half the original house, 1 metre from the boundary and 1 metre behind the front wall, so it reads as an addition.'],
+  ['Will the council accept a flat roof?','On a single storey, usually, up to 3 metres high. On two storeys it is only accepted where it suits the house, so plan for a pitched roof that matches.']],
+ sources:[['Hillingdon’s policy on extensions, in a council committee paper','https://modgov.hillingdon.gov.uk/documents/s61319/Planning+Committee+Report+Part+3_Policy+Appendices.pdf'],['Hillingdon’s conservation areas','https://pre.hillingdon.gov.uk/conservation-heritage-assets/conservation-areas'],['Hillingdon’s planning rule for shared houses','https://pre.hillingdon.gov.uk/planning-policy/article-4-directions/2'],['Planning Portal: extensions',PD_EXT],['Planning Portal: loft conversions',PD_LOFT]]}
+});
+if(!process.argv.includes('--staging'))for(const k in AREAS)if(AREAS[k].draft)delete AREAS[k];
 // Case studies. Facts come from the owner, or from what the photos show. "ask" lists what is still missing.
 export const CASES={
 job1:{type:'New builds',where:'Cippenham, Slough',what:'Eight new-build houses',status:'Completed',
