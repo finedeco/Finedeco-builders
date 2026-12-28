@@ -1,0 +1,16 @@
+{
+  "name": "finedeco-builders",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "images": "node src/images.mjs",
+    "build": "node src/build.mjs",
+    "staging": "node src/build.mjs --staging",
+    "check": "node src/check.mjs"
+  },
+  "devDependencies": {
+    "lightningcss": "^1.30.0",
+    "purgecss": "^7.0.2",
+    "sharp": "^0.34.0"
+  }
+}

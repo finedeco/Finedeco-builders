@@ -1,0 +1,38 @@
+# Change log: staging, 28 December 2026
+Not live. Waiting for the owner's approval.
+
+## Speed (local Lighthouse, same machine before and after)
+| Homepage | Before | After |
+|---|---|---|
+| Download size, mobile | 5,200 KiB | 484 KiB |
+| Mobile performance | 76 | 99 |
+| Main content shown, mobile | 7.2 s | 2.3 s |
+| Desktop performance | 97 | 100 |
+| Accessibility, mobile / desktop | 93 / 96 | 100 / 100 |
+
+- 35 photos now have WebP copies in several sizes, with srcset, sizes and fixed dimensions. Originals kept.
+- First slideshow photo loads first. Other slides, the moving strip and photos lower down wait until needed.
+- Fonts come from our own site, not Google. Styles are inside each page. The page script went from 75 KB to about 14 KB.
+
+## Accessibility
+- Dark text on green buttons (white on green was too faint).
+- Slideshow dots, icons and links are easier to tap.
+- 0 automated accessibility faults on all 22 pages, phone and desktop.
+
+## Search
+- New: Slough, Maidenhead, Areas we cover, Already have planning permission, Our projects, About us.
+- Rewritten: extensions, loft conversions, renovations. All 7 projects are now case studies.
+- `/rear-extension/` and `/portfolio/` were "not found" and still in search results. Now forwarded, along with likely old addresses.
+- Structured data: services by town, page trails, company number. Sitemap: 16 to 22 pages.
+- FAQ and review star markup left out on purpose: Google does not show them for a business marking up its own site.
+
+## Enquiries
+- Request a quote, Call us and WhatsApp on service, area, project-planning and About pages.
+- Drawing upload with file checks: built, off.
+- Consent banner and Google Analytics events: built, off.
+
+## Removed
+- `app.js` and `content.js` (included an unused dashboard). Content moved to `src/`. Old versions are in Git history.
+
+## Left out because nothing proves it yet
+Insurance, qualifications, warranty terms, timescales, project towns, Slough flats, Maidenhead houses. Ruislip, Ickenham and Pinner pages.

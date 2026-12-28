@@ -1,0 +1,351 @@
+{
+ "bath-green": {
+  "file": "bath-green.jpg",
+  "w": 1900,
+  "h": 1181,
+  "v": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "bath-marble": {
+  "file": "bath-marble.jpg",
+  "w": 1370,
+  "h": 1260,
+  "v": [
+   480,
+   800,
+   1200,
+   1370
+  ]
+ },
+ "bedroom": {
+  "file": "bedroom.jpg",
+  "w": 950,
+  "h": 794,
+  "v": [
+   480,
+   800,
+   950
+  ]
+ },
+ "dining": {
+  "file": "dining.jpg",
+  "w": 1500,
+  "h": 1339,
+  "v": [
+   480,
+   800,
+   1200,
+   1500
+  ]
+ },
+ "extension": {
+  "file": "extension.jpg",
+  "w": 1030,
+  "h": 690,
+  "v": [
+   480,
+   800,
+   1030
+  ]
+ },
+ "garage-room": {
+  "file": "garage-room.jpg",
+  "w": 1300,
+  "h": 874,
+  "v": [
+   480,
+   800,
+   1300
+  ]
+ },
+ "guest-room": {
+  "file": "guest-room.jpg",
+  "w": 1600,
+  "h": 1104,
+  "v": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "hall-tiles": {
+  "file": "hall-tiles.jpg",
+  "w": 1000,
+  "h": 1500,
+  "v": [
+   480,
+   800,
+   1000
+  ]
+ },
+ "hmo-bedroom": {
+  "file": "hmo-bedroom.jpg",
+  "w": 742,
+  "h": 1331,
+  "v": [
+   480,
+   742
+  ]
+ },
+ "hmo-ensuite": {
+  "file": "hmo-ensuite.jpg",
+  "w": 742,
+  "h": 1331,
+  "v": [
+   480,
+   742
+  ]
+ },
+ "hmo-loft": {
+  "file": "hmo-loft.jpg",
+  "w": 860,
+  "h": 750,
+  "v": [
+   480,
+   860
+  ]
+ },
+ "hmo-room4": {
+  "file": "hmo-room4.jpg",
+  "w": 742,
+  "h": 1331,
+  "v": [
+   480,
+   742
+  ]
+ },
+ "hmo-tour": {
+  "file": "hmo-tour.jpg",
+  "w": 742,
+  "h": 1331,
+  "v": [
+   480,
+   742
+  ]
+ },
+ "kitchen": {
+  "file": "kitchen.jpg",
+  "w": 1861,
+  "h": 1246,
+  "v": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "logo": {
+  "file": "logo.png",
+  "w": 640,
+  "h": 430,
+  "v": [
+   208,
+   320
+  ]
+ },
+ "media-dark": {
+  "file": "media-dark.jpg",
+  "w": 960,
+  "h": 780,
+  "v": [
+   480,
+   800,
+   960
+  ]
+ },
+ "media-oak": {
+  "file": "media-oak.jpg",
+  "w": 1600,
+  "h": 1174,
+  "v": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "nb-aerial": {
+  "file": "nb-aerial.jpg",
+  "w": 1260,
+  "h": 771,
+  "v": [
+   480,
+   800,
+   1260
+  ]
+ },
+ "nb-bath": {
+  "file": "nb-bath.jpg",
+  "w": 960,
+  "h": 1120,
+  "v": [
+   480,
+   800,
+   960
+  ]
+ },
+ "nb-bedroom": {
+  "file": "nb-bedroom.jpg",
+  "w": 1600,
+  "h": 1200,
+  "v": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "nb-front": {
+  "file": "nb-front.jpg",
+  "w": 1260,
+  "h": 769,
+  "v": [
+   480,
+   800,
+   1260
+  ]
+ },
+ "nb-garden": {
+  "file": "nb-garden.jpg",
+  "w": 1280,
+  "h": 780,
+  "v": [
+   480,
+   800,
+   1280
+  ]
+ },
+ "nb-kitchen": {
+  "file": "nb-kitchen.jpg",
+  "w": 1220,
+  "h": 915,
+  "v": [
+   480,
+   800,
+   1220
+  ]
+ },
+ "nb-lounge2": {
+  "file": "nb-lounge2.jpg",
+  "w": 1260,
+  "h": 835,
+  "v": [
+   480,
+   800,
+   1260
+  ]
+ },
+ "nb-lounge3": {
+  "file": "nb-lounge3.jpg",
+  "w": 1248,
+  "h": 820,
+  "v": [
+   480,
+   800,
+   1248
+  ]
+ },
+ "nb-shower": {
+  "file": "nb-shower.jpg",
+  "w": 900,
+  "h": 1180,
+  "v": [
+   480,
+   800,
+   900
+  ]
+ },
+ "nb-top": {
+  "file": "nb-top.jpg",
+  "w": 1280,
+  "h": 860,
+  "v": [
+   480,
+   800,
+   1280
+  ]
+ },
+ "nb-tour": {
+  "file": "nb-tour.jpg",
+  "w": 464,
+  "h": 832,
+  "v": [
+   464
+  ]
+ },
+ "plot-aerial": {
+  "file": "plot-aerial.jpg",
+  "w": 995,
+  "h": 680,
+  "v": [
+   480,
+   800,
+   995
+  ]
+ },
+ "plot-before": {
+  "file": "plot-before.jpg",
+  "w": 549,
+  "h": 732,
+  "v": [
+   480,
+   549
+  ]
+ },
+ "plot-site": {
+  "file": "plot-site.jpg",
+  "w": 1105,
+  "h": 720,
+  "v": [
+   480,
+   800,
+   1105
+  ]
+ },
+ "shower-green": {
+  "file": "shower-green.jpg",
+  "w": 1241,
+  "h": 1404,
+  "v": [
+   480,
+   800,
+   1241
+  ]
+ },
+ "stairs": {
+  "file": "stairs.jpg",
+  "w": 893,
+  "h": 1600,
+  "v": [
+   480,
+   800,
+   893
+  ]
+ },
+ "wardrobes": {
+  "file": "wardrobes.jpg",
+  "w": 1459,
+  "h": 1404,
+  "v": [
+   480,
+   800,
+   1200,
+   1459
+  ]
+ },
+ "white-house": {
+  "file": "white-house.jpg",
+  "w": 960,
+  "h": 720,
+  "v": [
+   480,
+   800,
+   960
+  ]
+ }
+}

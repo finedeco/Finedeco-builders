@@ -1,0 +1,17 @@
+// Switches and facts that need the owner's say-so.
+// Anything false or empty stays OFF the live build. The staging build shows it with a "Draft" label.
+export const CONFIG={
+  origin:'https://finedecoltd.co.uk',
+  // Formspree form ID (the part after /f/). Empty = visitors finish by WhatsApp or email.
+  formId:'',
+  // Turn on only when the Formspree plan accepts files AND its server-side file rules are set. See README.
+  uploads:false,
+  // GA4 Measurement ID, e.g. G-XXXXXXXXXX. Empty = no Google code, no cookies, no banner.
+  ga4Id:'',
+  approved:{
+    pricing:false,   // from-prices, what they include, and VAT treatment
+    director:false,  // director's name and words on the About page
+    ongoing:false    // Slough flats and Maidenhead houses on the projects page
+  }
+};
+export const FILES={max:5,each:10,total:20,types:'.pdf,.jpg,.jpeg,.png',say:'PDF, JPG or PNG. Up to 5 files, 10 MB each and 20 MB in total.'};

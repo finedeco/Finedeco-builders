@@ -1,0 +1,284 @@
+{
+ "site": {
+  "formId": "",
+  "reviewUrl": "https://uk.trustpilot.com/review/finedecoltd.co.uk",
+  "reviewNote": "Rated 4.2 out of 5 from 8 reviews on Trustpilot, as of 27 December 2026. These are two of our customers' reviews.",
+  "privacy": "Who we are\nFine Deco Ltd, trading as Fine Deco Builders, is responsible for the personal details you give us through this website. Company number 11210778. Registered office: 117 Bath Road, Slough SL1 3UW.\nFor anything about your details, email info@finedecogroup.com or call 01753 983002.\n\nWhat we collect\nWhen you send an enquiry: your name, phone number, email address if you give one, the postcode of the job, when you would like to start, and what you write in the message.\nIf you call, email or WhatsApp us, we also have your contact details and what you tell us.\nOur website host records technical details such as your IP address to keep the site running and secure.\n\nWhy we use it\nTo reply to you, arrange a visit, prepare a quote and carry out the work. Our legal reason is that you asked us to take steps before a contract, or that we have a contract with you.\nTo keep business, tax and building records. Our legal reason is a legal obligation, or our legitimate interest in keeping proper records.\nWe do not sell your details or add you to a mailing list.\n\nWho else handles it\nFormspree, a company in the United States, delivers messages from our enquiry form to our email.\nWhatsApp handles your message if you choose to contact us that way. Our email provider holds the emails you send us.\nGitHub hosts this website, so it receives your IP address when you visit.\nIf you go ahead with a job, we share what is needed with the trades, designers, suppliers and building control bodies working on it.\n\nDetails sent outside the UK\nSome of these companies handle details in the United States or other countries. Where they do, we rely on the safeguards UK data protection law allows, such as approved contract terms. Ask us if you would like to know more.\n\nHow long we keep it\nEnquiries that do not go ahead: up to 12 months after we last spoke.\nJobs we carry out: at least 6 years after the work ends, for tax records and in case of any later question about the work.\n\nCookies\nThis website does not set advertising or visitor tracking cookies.\n\nYour rights\nYou can ask for a copy of your details, or ask us to correct them, delete them, limit how we use them or pass them on. You can also object to how we use them. Email info@finedecogroup.com and we will reply within one month.\n\nComplaints\nIf you are unhappy with how we have used your details, email info@finedecogroup.com. We will confirm we have your complaint within 30 days and look into it without undue delay.\nYou can also complain to the Information Commissioner's Office at ico.org.uk or on 0303 123 1113.\n\nChanges\nLast updated 28 December 2026. We will update this page if anything changes.",
+  "invHead": "Build your property portfolio with one team",
+  "invIntro": "We help investors and landlords turn tired houses, empty commercial units and building plots into homes people want to live in.",
+  "invSteps": "Tell us your goal | A single buy-to-let, a shared house or a larger site. Tell us where you are looking and what you want to spend on the building work.\nWe look at the property | We check the layout, condition and likely building work, so you know what you are taking on.\nPlans and permissions | We help with drawings, planning and building regulations before work is booked in.\nWe build it | One project manager runs the trades and keeps you up to date, wherever you live.\nReady to let | We hand over a finished property. If you want it let and managed, our lettings company can take it from there.",
+  "logo": "photos/logo.png",
+  "facts": "10+ | years of building experience\n40+ | people in our trade team\n1 | project manager on every job",
+  "name": "Fine Deco Builders",
+  "headline": "Builders in Slough, Maidenhead and London",
+  "whatsapp": "07429 636162",
+  "instagram": "finedecogroup",
+  "intro": "We plan, design and build new homes, extensions, loft and garage conversions, and renovations for homes and businesses.",
+  "about": "With over a decade of experience in construction, we work on homes and commercial buildings in and around London.\n\nOur team of more than 40 includes tilers, electricians, plumbers and a dedicated steelwork crew. Every project has its own project manager, who checks the work and keeps it to the agreed timeline.",
+  "phone": "01753 983002",
+  "email": "info@finedecogroup.com",
+  "address": "117 Bath Road\nSlough SL1 3UW",
+  "hours": "Weekdays, 9am to 6pm",
+  "legal": "Fine Deco Ltd. Registered in England and Wales, company number 11210778. Registered office: 117 Bath Road, Slough SL1 3UW.",
+  "extras": "Design and architecture | Drawings and design ideas worked up with you before building starts.\nPlanning and permits | Help with applications and the paperwork your project needs.\nProject management | One person to speak to, who keeps the trades and the timeline on track.\nInterior design | Layouts, finishes and fittings chosen to suit how you use the space.\nEnergy efficiency | Ways to cut heat loss and running costs while the work is open.\nSmart home systems | Wiring and controls planned in early, so nothing is added as an afterthought.\nLandscaping | Patios, paths and outdoor space finished along with the building.\nWarranty and aftercare | Someone to call if anything needs attention after we finish.",
+  "steps": "Tell us about the job | Call us or send the form with a rough idea of what you want and where you are.\nWe visit and measure | We look at the space with you and talk through what is possible.\nYou get a written quote | It sets out the work and the price, so you can decide in your own time.\nWe build and finish | Once the building work is complete, we can fit your flooring too."
+ },
+ "items": [
+  {
+   "id": "rev1",
+   "kind": "review",
+   "title": "House extension, December 2026",
+   "text": "Excellent Service and Outstanding House Extension – Highly Recommended!",
+   "place": "See it on Trustpilot",
+   "link": "https://uk.trustpilot.com/reviews/6b2bf5a3af466e30d60976e1"
+  },
+  {
+   "id": "rev2",
+   "kind": "review",
+   "title": "New bathroom and glass room, May 2019",
+   "text": "Friendly, reliable, quality focussed company.",
+   "place": "See it on Checkatrade",
+   "link": "https://www.checkatrade.com/trades/FineDeco"
+  },
+  {
+   "id": "newbuilds",
+   "img": "photos/nb-front.jpg",
+   "kind": "service",
+   "title": "New builds",
+   "text": "A new home built around how you live.",
+   "detail": "We work with you on the construction, design and style of a new home, from the first plans to the finished building.\n\nTalk to us early, ideally while your drawings are being prepared, so budget and buildability are considered from the start. You will usually need planning permission and building regulations approval."
+  },
+  {
+   "id": "renovations",
+   "img": "photos/bath-green.jpg",
+   "kind": "service",
+   "title": "Renovations",
+   "text": "Houses and business premises transformed, from concept to completion.",
+   "detail": "Our builders renovate homes and businesses, from a single room or bathroom to a whole property.\n\nIt helps to list what must be done now and what can wait. We can then plan the messy work first and leave decoration and flooring until last."
+  },
+  {
+   "id": "extensions",
+   "img": "photos/extension.jpg",
+   "kind": "service",
+   "title": "Extensions",
+   "text": "Expand your home without the hassle of moving.",
+   "detail": "We design extensions to blend with the house you already have. Rear extensions are a speciality, and can give you a larger kitchen, a dining space or an extra living room.\n\nSome extensions can be built under permitted development and others need planning permission. Check with your council before work starts. Building regulations normally apply either way."
+  },
+  {
+   "id": "conversions",
+   "img": "photos/hmo-loft.jpg",
+   "kind": "service",
+   "title": "Loft conversions",
+   "text": "Turn your loft into a bedroom, a home office or a quiet place to read.",
+   "detail": "A loft can become almost any room you need, from a reading corner with a view to a spacious office with plenty of natural light.\n\nThe main questions are head height, where the stairs will go and fire safety. We can look at the space and tell you what is realistic."
+  },
+  {
+   "id": "garages",
+   "img": "photos/garage-room.jpg",
+   "kind": "service",
+   "title": "Garage conversions",
+   "text": "Make a little-used garage part of your home.",
+   "detail": "A garage can become a bedroom, office, playroom or utility room without adding to the footprint of your house.\n\nInsulation, damp and the floor level are the main things to get right. Check whether you need planning permission, as some homes have conditions that protect parking spaces.\n\nThe photo is an example of a finished garage room."
+  },
+  {
+   "id": "team",
+   "img": "photos/plot-site.jpg",
+   "kind": "service",
+   "title": "Trades and project management",
+   "text": "One team and one project manager from start to finish.",
+   "detail": "Our team includes tilers, electricians, plumbers and a dedicated steelwork crew, so one company can run the whole job.\n\nEach project has its own project manager, who checks the work and keeps it to the timeline agreed with you. We can also help with design and architectural services, planning and permits, interiors, smart home systems, energy efficiency and landscaping."
+  },
+  {
+   "id": "inv1",
+   "kind": "invest",
+   "title": "HMO conversions",
+   "text": "Family houses turned into well-planned shared homes, with the fire safety, kitchens, bathrooms and room sizes thought through from the start."
+  },
+  {
+   "id": "inv2",
+   "kind": "invest",
+   "title": "Commercial to residential",
+   "text": "Shops, offices and other commercial buildings converted into flats or houses, where planning rules allow."
+  },
+  {
+   "id": "inv3",
+   "kind": "invest",
+   "title": "Refurbish to let",
+   "text": "From a light refresh between tenants to a full strip-out, using finishes that are easy to look after."
+  },
+  {
+   "id": "inv4",
+   "kind": "invest",
+   "title": "New builds and plots",
+   "text": "Houses and flats built on cleared or under-used land, from groundwork to finished homes."
+  },
+  {
+   "id": "inv5",
+   "kind": "invest",
+   "title": "Planning and design",
+   "text": "Help with layouts, drawings and applications, so the scheme is clear before you commit to building."
+  },
+  {
+   "id": "inv6",
+   "kind": "invest",
+   "title": "Letting and management",
+   "text": "Once the work is done, our sister company Acre Lettings and Properties can find tenants and look after the property."
+  },
+  {
+   "id": "job1",
+   "kind": "project",
+   "cat": "New builds",
+   "place": "Slough",
+   "title": "Eight new-build houses",
+   "text": "An overgrown plot in Slough turned into eight new family houses.",
+   "detail": "The plot started with an old boarded-up house and long grass running to the back fence. We cleared it and built eight new houses in brick and block, with steel beams and timber floors. They stand in rows of two, three and three, with red brick fronts, dark windows and doors, and parking in front.\n\nThe house shown has a sage green fitted kitchen, herringbone floors downstairs and doors from the living room to a fenced garden. There is a cloakroom on the ground floor and a tiled bathroom upstairs.\n\nThe top floor is one large room with roof windows, built-in storage and its own shower room.",
+   "gal": [
+    "photos/nb-aerial.jpg|After: eight new houses with parking in front|s42",
+    "photos/nb-front.jpg|Red brick fronts with dark windows and doors|s50",
+    "photos/nb-lounge2.jpg|Living and dining room with doors to the garden|s40",
+    "photos/nb-kitchen.jpg|Sage green kitchen with herringbone floor|s55",
+    "photos/nb-tour.mp4|Video: a tour of one of the finished houses",
+    "photos/nb-lounge3.jpg|Herringbone floor and under-stairs seating area",
+    "photos/nb-top.jpg|Top-floor room with roof windows",
+    "photos/nb-shower.jpg|Shower room on the top floor",
+    "photos/nb-bath.jpg|Main bathroom with marble-look tiles",
+    "photos/nb-bedroom.jpg|First-floor bedroom, furnished",
+    "photos/nb-garden.jpg|Fenced garden with lawn",
+    "photos/plot-before.jpg|Before: the plot and old house",
+    "photos/plot-aerial.jpg|In progress: steel beams and floor joists",
+    "photos/plot-site.jpg|In progress: brickwork up to first-floor level"
+   ]
+  },
+  {
+   "id": "job3",
+   "kind": "project",
+   "cat": "Extensions",
+   "title": "Rear extension with kitchen and dining room",
+   "text": "A bright open kitchen with a large island, opening onto a new patio.",
+   "detail": "The single-storey extension has a pitched tiled roof and yellow brick that sits well beside the original house. Black-framed bi-fold doors open onto a large paved patio.\n\nInside, navy and pale units run around a stone-look island with copper pendant lights above and a rooflight bringing in daylight. The dining area has its own drinks station, with a wine fridge, glass-fronted cupboards and a mosaic splashback.",
+   "gal": [
+    "photos/kitchen.jpg|Navy kitchen with island and copper pendants|s27",
+    "photos/dining.jpg|Dining area with drinks station|s88",
+    "photos/extension.jpg|The extension and new patio|s50"
+   ]
+  },
+  {
+   "id": "job4",
+   "kind": "project",
+   "cat": "Renovations",
+   "title": "Period home renovated throughout",
+   "text": "Bathrooms, bedrooms, stairs, floors and fitted furniture, finished to match.",
+   "detail": "The arch, painted staircase and turned spindles keep the character of the house, with new carpet on the stairs and a patterned tile floor in the hall.\n\nThe shower room has green brick-style tiles with brushed-gold fittings. The bedrooms have wood-look floors, oak doors, brass switches and fitted wardrobes. One bedroom opens into its own shower room.",
+   "gal": [
+    "photos/bath-green.jpg|Green tiled shower room with brushed-gold fittings|s86",
+    "photos/wardrobes.jpg|Fitted wardrobes and dressing area|s70",
+    "photos/hall-tiles.jpg|Patterned hall tiles and original arch",
+    "photos/shower-green.jpg|Walk-in shower with rain head",
+    "photos/guest-room.jpg|Bedroom with its own shower room",
+    "photos/stairs.jpg|Painted staircase with new carpet",
+    "photos/bedroom.jpg|Oak doors and wood-look floor"
+   ]
+  },
+  {
+   "id": "job7",
+   "kind": "project",
+   "cat": "HMO conversions",
+   "place": "Harrow",
+   "title": "3-bed house turned into a 6-bed HMO",
+   "text": "A family house reworked into six furnished letting rooms.",
+   "detail": "This house had three bedrooms. We replanned the layout to make a six-bedroom shared home.\n\nThe rooms shown have new floors, spotlights, fitted blinds and space for a desk and wardrobe. Several open straight into their own shower room, with large tiles, glass screens and heated towel rails.\n\nSmoke alarms and safety signs are fitted throughout.",
+   "gal": [
+    "photos/hmo-loft.jpg|Loft bedroom with a roof window",
+    "photos/hmo-room4.jpg|Bedroom with desk, TV and new flooring",
+    "photos/hmo-tour.mp4|Video: a quick tour of the finished house",
+    "photos/hmo-bedroom.jpg|Carpeted bedroom with spotlights and blind",
+    "photos/hmo-ensuite.jpg|Shower room opening straight off the bedroom"
+   ]
+  },
+  {
+   "id": "job2",
+   "kind": "project",
+   "cat": "New builds",
+   "title": "Detached house in white render and red brick",
+   "text": "A two-storey home with dark windows, a tiled porch roof and a block-paved drive.",
+   "detail": "White render sits above a red-brick base, with black window frames, gutters and roof tiles to match. Outside, the drive is laid in dark block paving with planting along the front.",
+   "gal": [
+    "photos/white-house.jpg|The finished front and drive|s68"
+   ]
+  },
+  {
+   "id": "job8",
+   "kind": "project",
+   "cat": "Bathrooms",
+   "title": "Bathroom in dark marble-look tiles",
+   "text": "Large dark tiles around the bath, with warm stone tones on the walls and floor.",
+   "detail": "Big marble-look tiles wrap the bath and the wall behind it. The rest of the room is tiled in a warm stone colour.\n\nA wall-hung vanity with a round-edged basin keeps the floor clear, with a wall-mounted tap, round mirror, glass bath screen and chrome towel rail.",
+   "gal": [
+    "photos/bath-marble.jpg|Dark marble-look tiles around the bath|s84"
+   ]
+  },
+  {
+   "id": "job6",
+   "kind": "project",
+   "cat": "Renovations",
+   "title": "Fitted media walls and storage",
+   "text": "Built-in TV walls with lighting, shelves and cupboards, in two different homes.",
+   "detail": "One wall is finished in warm oak-look panels and slats, with a long run of white cupboards and open shelves. The other uses dark marble-look panels with lit shelving.\n\nBoth hide storage and bring the lighting into the design.",
+   "gal": [
+    "photos/media-oak.jpg|Oak-look panels with white storage|s52",
+    "photos/media-dark.jpg|Dark marble-look wall with lit shelves"
+   ]
+  },
+  {
+   "id": "faq1",
+   "kind": "faq",
+   "title": "Do I need planning permission?",
+   "text": "Some extensions, loft conversions and garage conversions can be done under permitted development, without a full planning application. Size, height, location and past alterations all matter, and flats, listed buildings and conservation areas have tighter rules.\n\nAlways check with your local council before work starts."
+  },
+  {
+   "id": "faq2",
+   "kind": "faq",
+   "title": "Will the work need building regulations approval?",
+   "text": "Most structural work does, including extensions, loft conversions and new homes. It is separate from planning permission and covers things like structure, fire safety, insulation and drainage.\n\nKeep the completion certificate, because you will need it if you sell."
+  },
+  {
+   "id": "faq3",
+   "kind": "faq",
+   "title": "Do I need to tell my neighbours?",
+   "text": "If you are working on a shared wall, building on the boundary or digging close to a neighbour's building, the Party Wall Act may mean you have to give them written notice first. It is best to talk to them early either way."
+  },
+  {
+   "id": "faq4",
+   "kind": "faq",
+   "title": "Can I stay in my home during the work?",
+   "text": "Often, yes, though it depends on the job. An extension can sometimes be built before it is opened up to the house. A full renovation is usually easier if you move out for part of it."
+  },
+  {
+   "id": "faq5",
+   "kind": "faq",
+   "title": "What do you need to give me a quote?",
+   "text": "Your postcode, a few photos, rough sizes and any drawings you have. Tell us when you would like to start and what matters most to you, and we can make the visit more useful."
+  },
+  {
+   "id": "faq6",
+   "kind": "faq",
+   "inv": true,
+   "title": "Does an HMO need a licence?",
+   "text": "In England, a shared house with five or more people from more than one household usually needs an HMO licence. Some councils also license smaller shared houses, so check with the council where the property is."
+  },
+  {
+   "id": "faq7",
+   "kind": "faq",
+   "inv": true,
+   "title": "Does an HMO need planning permission?",
+   "text": "A shared house for seven or more people needs planning permission. For three to six people it depends on the area, because some councils have removed the right to convert without applying. A licence and planning permission are separate, and you may need both."
+  },
+  {
+   "id": "faq8",
+   "kind": "faq",
+   "inv": true,
+   "title": "Can you work with investors who live elsewhere?",
+   "text": "Yes. Your project manager can send regular photos and updates, so you can follow the work without visiting the site."
+  }
+ ]
+}
