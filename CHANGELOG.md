@@ -71,3 +71,6 @@ Approved by the owner and put live on 28 December 2026. The version before is sa
 
 ## Left out because nothing proves it yet
 Insurance, qualifications, warranty terms. The four-house development, as its town is not stated. Purchase prices and valuations.
+
+## Phone number, 2 January 2027
+- Landline changed from 01753 983002 to 020 3797 7578 on every page, at the owner's request. WhatsApp stays 07429 636162.
